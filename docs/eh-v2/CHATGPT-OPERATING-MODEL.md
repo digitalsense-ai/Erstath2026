@@ -38,6 +38,8 @@ Relateret: [Virksomhedsblueprint](README.md) · [Chat-first-arkitektur](CHAT-FIR
 
 Ingen masseimport af V1 eller automatisk optagelse af AI-genererede regler. Lav først en lille, fagligt kontrolleret EH-håndbog med 1) identitet og mandat, 2) fagregler/kilder, 3) otte arbejdsprocesser, 4) interview/spørgsmål, 5) skabeloner og 6) kvalitet, sikkerhed og eskalering. Mærk hver regel med kilde, version, status (udkast/godkendt/forældet), ejer og reviewdato. Adskil kommercielle kriterier fra juridisk plausibilitet og informationskvalitet; interne vurderinger må ikke vises til kunden. V1's tre scores (Case Strength, Information Quality, Commercial Value) er analyseinput, ikke automatisk afgørelse eller valideret sandsynlighed. Anvend officielle kilder fra Retsinformation, Patienterstatningen og relevante myndigheder, ikke modellens hukommelse som endelig retskilde.
 
+**S2-præcisering:** [S2-screening](S2-SCREENING.md) fastlægger fem centrale informationsområder (ikke fem spørgsmål), versionsbevarelse af V1 og relevante supplerende felter, Smart Skip, V1-scorer og policybaseret next-step. Første samtale er ikke onboarding. [TEST-004](TEST-004-RESULT.md) er re-test med historiske syntetiske inputs.
+
 ## 3. Arbejdsbeskrivelse: Hvem gør hvad?
 
 A = kandidat til automatisering efter test og godkendelse, U = AI udarbejder forslag til menneskelig godkendelse, M = menneskelig beslutning. Under nuværende forsøg er alle handlinger simuleringer; ingen rigtige beskeder, registreringer, deadlines eller afgørelser.
