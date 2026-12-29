@@ -16,6 +16,8 @@ V1 bevares uændret i repository. V2 har sit eget dokumentationsspor i denne map
 
 **S2-præcisering, 29. december 2026:** Fem oprindelige informationsområder (ikke fem spørgsmål) er genindført. [S2-screening](S2-SCREENING.md) er fremtidig forsøgsinstruks. [TEST-004](TEST-004-RESULT.md) gentester de ti syntetiske sager; TEST-003 er bevaret, men dens fem-spørgsmålsloft er ikke længere gældende. V1-regler, scoring, policy og senere gates bevares.
 
+**V1-genbrug inkl. beslutningsmatrix:** [V1-REUSE-AND-MATRIX](V1-REUSE-AND-MATRIX.md) dokumenterer historiske forretningsmatrixer, aktuelle V1-score-/policyversioner, chat frem for formularer, og den kommercielle dækningsmangel i TEST-004. Ingen aktivering af udfasede direkte scoregrænser eller ny prispolitik.
+
 ## 1. Grundbeslutninger og designprincipper
 
 - **AI-first i udviklingen:** Afprøv ChatGPTs arbejde som første digitale medarbejder; kortlæg viden, arbejdsprocesser, hukommelse, værktøjer, automatisering og beføjelser før systemindkøb.
