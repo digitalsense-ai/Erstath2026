@@ -1,8 +1,8 @@
 # EH V2 — virksomhedsblueprint
 
-**Version:** 0.2 (arbejdsgrundlag)  
+**Version:** 0.3 (arbejdsgrundlag)  
 **Dato:** 29. december 2026  
-**Status:** Produktretning besluttet i dialog; øvrige designforslag afventer endelig godkendelse og leverandørtest.
+**Status:** ChatGPT-first udviklingsretningen er besluttet af Jan; øvrige designforslag afventer afprøvning og produktionsgodkendelse.
 
 ## Formål og forhold til EH V1
 
@@ -10,10 +10,13 @@ ErstatningsHjælp (EH) skal drive en erstatningsvirksomhed, ikke en softwarevirk
 
 V1 bevares uændret i repository. V2 har sit eget dokumentationsspor i denne mappe. V1 er en videnskilde, ikke automatisk et krav om at implementere den gamle arkitektur. Intet i V2 er endnu produktionsgodkendt.
 
-**Læs videre:** [Chat-first og AI-agentarkitektur](CHAT-FIRST-ARCHITECTURE.md) · [OpenAI-undersøgelse, EØS+Schweiz, pris og dokument-først](OPENAI-EU-ASSESSMENT.md).
+**Læs videre:** [ChatGPT som første digitale medarbejder — ny retning og konkret arbejdsmodel](CHATGPT-OPERATING-MODEL.md) · [Chat-first og AI-agentarkitektur](CHAT-FIRST-ARCHITECTURE.md) · [OpenAI-undersøgelse, EØS+Schweiz, pris og dokument-først](OPENAI-EU-ASSESSMENT.md) · [Danske systemer og priser](DANISH-SYSTEMS-ASSESSMENT.md).
+
+**Ny beslutning, 29. december 2026:** Afprøv EH's processer med eksisterende ChatGPT og syntetiske eller dokumenteret reelt anonyme data, før vi køber systemer. Bevar V1 som vidensgrundlag. Start med én fælles AI-motor; vælg det mindste nødvendige eksterne sagssystem/dokumentarkiv ud fra konstaterede behov. Alt i V2 skal fortsat bestå EØS+Schweiz-gaten før rigtig patientdatabehandling. Dette er ikke en godkendelse af nuværende ChatGPT til patientdata, en ændring af geografikravet eller en beslutning om køb/udvikling.
 
 ## 1. Grundbeslutninger og designprincipper
 
+- **AI-first i udviklingen:** Afprøv ChatGPTs arbejde som første digitale medarbejder; kortlæg viden, arbejdsprocesser, hukommelse, værktøjer, automatisering og beføjelser før systemindkøb.
 - Anvend eksisterende sagsbehandlings- og dokumenthåndteringssystemer; udvikl ikke et selvstændigt CRM, en databaseplatform eller dokumentportal som udgangspunkt.
 - Undersøg, om ét eksisterende system kan dække flere behov; færrest mulige leverandører og integrationer.
 - Prioritér danske leverandører, med europæiske alternativer. Jan har godkendt EØS og Schweiz som geografisk grænse for patientdata. Kravene beskrives i afsnit 7. ChatGPT er ønsket AI-platform, ikke godkendt leverandør; se særskilt undersøgelse.
@@ -91,11 +94,11 @@ Officielle referencekilder (kontrolleres igen før produktion):
 
 ## 8. Etableringsrækkefølge og åbne beslutninger
 
-1. Godkend virksomhedens processer og afprøv chat-first design med fiktive sager.
-2. Undersøg danske/EU sagsbehandlingssystemer med realistiske workflow-tests. Brug EØS+Schweiz-only for patientdata som ufravigelig leverandørgate.
-3. Afprøv den ønskede ChatGPT-løsning og/eller alternativ regional AI-platform på fiktive V1-testscenarier. Mål kvalitet, kildepræcision, sikkerhed og omkostning.
-4. Konfigurér standardløsninger og forbind kun nødvendige integrationer. Egen udvikling kræver særskilt begrundet beslutning.
-5. Gennemfør ende-til-ende-test og kvalificeret faglig/sikkerhedsmæssig gennemgang, før kontrolleret pilot med virkelige kunder.
+1. Klargør et lille EH-vidensgrundlag fra V1, fælles arbejdsinstruks og fiktive sagskort i nuværende ChatGPT; kun syntetiske/reelt anonyme data. Se [den konkrete arbejdsmodel](CHATGPT-OPERATING-MODEL.md).
+2. Gennemfør først en sammenhængende fiktiv sag og derefter relevante V1-scenarier; mål kvalitet, kildepræcision, faktisk medarbejdertid, fejl og omkostning. Afprøv ufølsomme eller fiktive hændelser manuelt før automatisering.
+3. Kortlæg funktioner der mangler, og vurder kun nødvendige danske/EØS+Schweiz-systemer, priser og integrationer. Genbrug standardløsninger; egen udvikling kræver særskilt begrundet beslutning.
+4. Verificér leverandører, databehandlingskæde, ChatGPT-produkt/konfiguration og myndighedsflow; EØS+Schweiz-only for patientdata er ufravigelig gate. Vælg evt. anden godkendt løsning til følsomme opgaver.
+5. Konfigurér kun godkendte standardløsninger, gennemfør ende-til-ende-test, faglig/sikkerhedsmæssig gennemgang og særskilt godkendelse før kontrolleret pilot med virkelige kunder.
 
 Åbent: pris-/honorarmodel, bemanding, budget, leverandører, præcis chatoplevelse, praktiske muligheder for officiel myndighedskommunikation, faktisk automatiseringsgrad, frist- og eskaleringspolitik, forretningsmæssige KPI'er og pilotkriterier.
 
