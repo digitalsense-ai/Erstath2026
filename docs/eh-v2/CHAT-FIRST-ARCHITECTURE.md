@@ -106,6 +106,9 @@ Brug kun fiktive V1-testcases. Start med 10–20 repræsentative scenarier (ny s
 - Nul tolererede uautoriserede handlinger, datalækager mellem sager eller automatisk afvisning i pilotkriterierne; øvrige kvalitets-/tidstærskler besluttes efter baseline. Hvis kvalitet eller leverandørintegrationsmuligheder er utilstrækkelige, ændres arbejdsgangen før pilot.
 - Sammenlign A og eventuelt B på samme fiktive testgrundlag. Mål kvalitet, antal manuelle indgreb, svar-/arbejdstid, omkostning, revisionsspor og fejl. Vælg den enkleste løsning, der består.
 
+### S2 i kunde-chatten (præcisering 29. december 2026)
+Kunde-chatten følger [S2-screening](S2-SCREENING.md): fem oprindelige informationsområder + relevante V1-udvidelser, fri beskrivelse, Smart Skip og mindst mulig nødvendig afklaring. Fem er antallet af områder, ikke et spørgsmålsloft. V1-score og ansvarlig routing internt; identitet, fuldmagt, dokumentadgang og formel accept er senere separate beslutninger. [Gentest af ti syntetiske cases](TEST-004-RESULT.md). Ingen patientdata eller produktionsgodkendelse.
+
 ## 8. Åbne spørgsmål
 
 - Kan en eksisterende dansk/EU sagsplatform tilbyde sikker kunde- og medarbejderchat, eller kan den integreres med en EU-baseret AI-platform?
