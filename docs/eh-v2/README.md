@@ -1,6 +1,6 @@
 # EH V2 — virksomhedsblueprint
 
-**Version:** 0.1 (arbejdsgrundlag)  
+**Version:** 0.2 (arbejdsgrundlag)  
 **Dato:** 29. december 2026  
 **Status:** Produktretning besluttet i dialog; øvrige designforslag afventer endelig godkendelse og leverandørtest.
 
@@ -10,13 +10,13 @@ ErstatningsHjælp (EH) skal drive en erstatningsvirksomhed, ikke en softwarevirk
 
 V1 bevares uændret i repository. V2 har sit eget dokumentationsspor i denne mappe. V1 er en videnskilde, ikke automatisk et krav om at implementere den gamle arkitektur. Intet i V2 er endnu produktionsgodkendt.
 
-**Læs videre:** [Chat-first og AI-agentarkitektur](CHAT-FIRST-ARCHITECTURE.md).
+**Læs videre:** [Chat-first og AI-agentarkitektur](CHAT-FIRST-ARCHITECTURE.md) · [OpenAI-undersøgelse, EØS+Schweiz, pris og dokument-først](OPENAI-EU-ASSESSMENT.md).
 
 ## 1. Grundbeslutninger og designprincipper
 
 - Anvend eksisterende sagsbehandlings- og dokumenthåndteringssystemer; udvikl ikke et selvstændigt CRM, en databaseplatform eller dokumentportal som udgangspunkt.
 - Undersøg, om ét eksisterende system kan dække flere behov; færrest mulige leverandører og integrationer.
-- Prioritér danske leverandører. EU-baserede leverandører er alternativet. Krav om EU-databehandling for sagsdata beskrives i afsnit 7.
+- Prioritér danske leverandører, med europæiske alternativer. Jan har godkendt EØS og Schweiz som geografisk grænse for patientdata. Kravene beskrives i afsnit 7. ChatGPT er ønsket AI-platform, ikke godkendt leverandør; se særskilt undersøgelse.
 - Kunden fortæller historien én gang. Én sagsmappe og ét sagsnummer er det autoritative omdrejningspunkt.
 - Automatisér indsamling, strukturering, rutineopgaver, opfølgning og administrativt forarbejde, hvor sikkerheden tillader det.
 - AI assisterer; mennesker træffer beslutninger om klientaccept/afvisning, juridiske vurderinger, indsendelser, væsentlige kundebeskeder og afslutning.
@@ -56,7 +56,7 @@ Foreslåede menneskelige funktioner (ikke nødvendigvis tre ansatte): virksomhed
 ## 5. Systemstrategi (kategorier, ikke valg)
 
 1. Eksisterende sagsbehandlingssystem som system of record: kunde, sag, dokumenter eller links, fakta, kommunikation, status, opgaver, frister og sporbarhed. Vælg helst ét system med dokumenthåndtering og økonomi.
-2. EU-baseret AI-platform: sikkert interview, faglig viden, dokumentanalyse og medarbejderassistance; ikke selvstændig journal/database.
+2. AI-platform med dokumenteret behandling i EØS og Schweiz: ChatGPT er den ønskede kandidat, betinget af fuld leverandør-/funktionsgodkendelse. Sikkert interview, faglig viden, dokumentanalyse og medarbejderassistance; ikke selvstændig journal/database. Undersøg også indbygget AI i det eksisterende dokument-/sagssystem.
 3. Automatisering: anvend først sagsplatformens egne workflows og godkendte integrationer. Brug kun en særskilt EU-baseret automatiseringsplatform, hvis nødvendigt.
 4. Tillægsydelser efter behov: lille hjemmeside, sikker kommunikation, digital underskrift, regnskab. Brug eksisterende offentlige løsninger til fuldmagt og myndighedsflow.
 
@@ -72,11 +72,11 @@ Indledende undersøgelse fra 29. december 2026:
 
 Ingen kandidat er godkendt eller købt. Ingen rigtige patientdata uploades under evaluering.
 
-## 7. EU-only og sikkerhed (EH-krav, ikke en generel juridisk konklusion)
+## 7. EØS+Schweiz-only og sikkerhed (EH-krav, ikke en generel juridisk konklusion)
 
-- Dansk leverandør foretrækkes; EU-baseret alternativ. Afklar selskabs-/koncernstruktur, jurisdiktion og databehandling.
-- Dokumentér EU-placering for lagring, model-inference, OCR, backup, katastrofegendannelse, logs, telemetri, support, underdatabehandlere og fjernadgang. Ingen adgang til sagsdata fra tredjelande efter EH's krav (også ved support).
-- Databehandleraftaler og undersøgelse af underdatabehandlerkæde; leverandørens konkrete produkt, funktioner og aftale skal overholde EH-kravet.
+- Dansk leverandør foretrækkes; europæisk alternativ. Afklar selskabs-/koncernstruktur, jurisdiktion og databehandling. EØS og Schweiz er godkendt som geografisk grænse; endnu ikke som godkendelse af en konkret leverandør.
+- Dokumentér placering inden for EØS og Schweiz for lagring, model-inference, OCR, øvrig behandling, backup, katastrofegendannelse, logs, telemetri, support, underdatabehandlere og fjernadgang. Ingen adgang til eller behandling af patientdata uden for dette område efter EH's krav (også ved support).
+- Databehandleraftaler og undersøgelse af underdatabehandlerkæde; leverandørens konkrete produkt, funktioner og aftale skal overholde EH-kravet. OpenAI's standardaftaler dokumenterer endnu ikke fuld opfyldelse; der må ikke sendes patientdata via ChatGPT eller integrationer før konkret godkendelse.
 - Afklar behandlingsgrundlag for almindelige og følsomme oplysninger, gennemsigtighed, fuldmagt, retention, konsekvensanalyse, adgangskontrol, sikker kommunikation, incident response, backup/restore og dataeksport før pilot med rigtige kunder. Ingen helbredsoplysninger indsamles uden forhåndsafklaring.
 - Ingen leverandørtræning på kundedata; krav til retention og dataminimering. Ingen sagsdata i offentlige AI-chats, GitHub, udvikling, demos eller tests; bevar originale dokumenter og ændringshistorik under fastlagt politik.
 - Mindste privilegie, medarbejderadgang per autoriseret sag, kundens adgang kun til egen sag/gyldig fuldmagt; revisionsspor for adgang, AI-forslag, ændringer, godkendelser og afsendelser. Ingen følsomme oplysninger i almindeligt SMS/mail, logs eller annoncer.
@@ -92,8 +92,8 @@ Officielle referencekilder (kontrolleres igen før produktion):
 ## 8. Etableringsrækkefølge og åbne beslutninger
 
 1. Godkend virksomhedens processer og afprøv chat-first design med fiktive sager.
-2. Undersøg danske/EU sagsbehandlingssystemer med realistiske workflow-tests. Brug EU-only som ufravigelig leverandørgate.
-3. Afprøv en EU-baseret AI-platform på fiktive V1-testscenarier. Mål kvalitet, kildepræcision, sikkerhed og omkostning.
+2. Undersøg danske/EU sagsbehandlingssystemer med realistiske workflow-tests. Brug EØS+Schweiz-only for patientdata som ufravigelig leverandørgate.
+3. Afprøv den ønskede ChatGPT-løsning og/eller alternativ regional AI-platform på fiktive V1-testscenarier. Mål kvalitet, kildepræcision, sikkerhed og omkostning.
 4. Konfigurér standardløsninger og forbind kun nødvendige integrationer. Egen udvikling kræver særskilt begrundet beslutning.
 5. Gennemfør ende-til-ende-test og kvalificeret faglig/sikkerhedsmæssig gennemgang, før kontrolleret pilot med virkelige kunder.
 
