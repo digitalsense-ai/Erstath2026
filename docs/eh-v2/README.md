@@ -18,6 +18,8 @@ V1 bevares uændret i repository. V2 har sit eget dokumentationsspor i denne map
 
 **V1-genbrug inkl. beslutningsmatrix:** [V1-REUSE-AND-MATRIX](V1-REUSE-AND-MATRIX.md) dokumenterer historiske forretningsmatrixer, aktuelle V1-score-/policyversioner, chat frem for formularer, og den kommercielle dækningsmangel i TEST-004. Ingen aktivering af udfasede direkte scoregrænser eller ny prispolitik.
 
+**Pausepunkt efter TEST-006:** [Interaktiv S2-test](TEST-006-RESULT.md) afsluttet. S2-arbejdet er parkeret efter Jans ønske (ikke produktionsgodkendt); næste arbejdsemne ved senere anmodning er genbrug af de eksisterende V1-kunde- og medarbejderrejser, se [DOC-17](../17-user-journey.md), [UX-001](../ux/UX-001-user-journey-overview.md) og [Module 4](../../frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md). Ingen nye regler eller automatiseringer.
+
 ## 1. Grundbeslutninger og designprincipper
 
 - **AI-first i udviklingen:** Afprøv ChatGPTs arbejde som første digitale medarbejder; kortlæg viden, arbejdsprocesser, hukommelse, værktøjer, automatisering og beføjelser før systemindkøb.
