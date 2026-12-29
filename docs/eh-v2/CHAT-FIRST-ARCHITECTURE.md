@@ -1,8 +1,8 @@
 # EH V2 — Chat-first og AI-agentarkitektur
 
-**Version:** 0.2 (forslag til afprøvning)  
+**Version:** 0.3 (forslag til afprøvning)  
 **Dato:** 29. december 2026  
-**Relateret:** [EH V2 virksomhedsblueprint](README.md) · [OpenAI-undersøgelse og dokument-først](OPENAI-EU-ASSESSMENT.md)
+**Relateret:** [EH V2 virksomhedsblueprint](README.md) · [OpenAI-undersøgelse og dokument-først](OPENAI-EU-ASSESSMENT.md) · [ChatGPT-first arbejdsmodel](CHATGPT-OPERATING-MODEL.md)
 
 ## 1. Ny idé
 
@@ -11,6 +11,8 @@ Kunden starter og fortsætter i en sikker chat. Medarbejderen arbejder også via
 Chat er betjeningsfladen; sagsbehandlingssystemet er stadig det autoritative system. Vi må ikke gemme den eneste kopi af fakta, dokumenter, godkendelser, frister eller opgaver i et AI-chatvindue. Både kunde og medarbejder skal have adgang til eksisterende sikre dokument-, sags- og godkendelsesvisninger, når chat ikke er egnet.
 
 Formålet er en enkel workflow-baseret virksomhed, ikke at bygge endnu en agentplatform.
+
+**Beslutning 29. december 2026:** Afprøv først EH's digitale medarbejder interaktivt i eksisterende ChatGPT på syntetiske eller dokumenteret reelt anonyme data. Bevar V1 som fagligt grundlag, test én fælles AI-motor før evt. specialisering, og udskyd indkøb af sags-/dokumentsystemer, indtil vi har konkret evidens for behovet. Se [arbejdsmodel og testplan](CHATGPT-OPERATING-MODEL.md). Diagrammet nedenfor er et fremtidigt driftsmål, ikke den nuværende opsætning. EØS+Schweiz-gaten for patientdata og separate adgangskontekster er uændret; den nuværende ChatGPT-løsning er ikke godkendt til rigtige patientdata.
 
 ## 2. Anbefalet startarkitektur
 
@@ -56,7 +58,7 @@ Adgang og godkendelseskrav håndhæves i systemer/workflow/politik uden for prom
 - Mål, om specialisering forbedrer kvalitet eller tid/omkostning i forhold til A. Udvid kun ved dokumenteret gevinst.
 - En ekstra verifieringsopgave eller anden model er mulig ved komplekse sager, men erstatter ikke kvalificeret menneskelig vurdering.
 
-Beslutningsforslag: A først. Produktet skal ikke afhænge af en specialbygget orkestreringsplatform. Hvis eksisterende EU-løsninger kan levere de tre arbejdsformer via standardkonfiguration, anvendes dem. Hvis ikke, start med en sikker standard-intake og intern AI-assistent, før der investeres i egen chatintegration.
+Beslutning i dialog: A først til udvikling og fiktive tests; ingen produktionsgodkendelse. Produktet skal ikke afhænge af en specialbygget orkestreringsplatform. Hvis eksisterende EU-løsninger kan levere de tre arbejdsformer via standardkonfiguration, anvendes dem. Hvis ikke, start med en sikker standard-intake og intern AI-assistent, før der investeres i egen chatintegration.
 
 ## 4. Fælles sagsdata, ikke fælles fri chathukommelse
 
