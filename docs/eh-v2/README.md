@@ -1,6 +1,6 @@
 # EH V2 — virksomhedsblueprint
 
-**Version:** 0.3 (arbejdsgrundlag)  
+**Version:** 0.4 (arbejdsgrundlag)  
 **Dato:** 29. december 2026  
 **Status:** ChatGPT-first udviklingsretningen er besluttet af Jan; øvrige designforslag afventer afprøvning og produktionsgodkendelse.
 
@@ -13,6 +13,8 @@ V1 bevares uændret i repository. V2 har sit eget dokumentationsspor i denne map
 **Læs videre:** [ChatGPT som første digitale medarbejder — ny retning og konkret arbejdsmodel](CHATGPT-OPERATING-MODEL.md) · [Chat-first og AI-agentarkitektur](CHAT-FIRST-ARCHITECTURE.md) · [OpenAI-undersøgelse, EØS+Schweiz, pris og dokument-først](OPENAI-EU-ASSESSMENT.md) · [Danske systemer og priser](DANISH-SYSTEMS-ASSESSMENT.md).
 
 **Ny beslutning, 29. december 2026:** Afprøv EH's processer med eksisterende ChatGPT og syntetiske eller dokumenteret reelt anonyme data, før vi køber systemer. Bevar V1 som vidensgrundlag. Start med én fælles AI-motor; vælg det mindste nødvendige eksterne sagssystem/dokumentarkiv ud fra konstaterede behov. Alt i V2 skal fortsat bestå EØS+Schweiz-gaten før rigtig patientdatabehandling. Dette er ikke en godkendelse af nuværende ChatGPT til patientdata, en ændring af geografikravet eller en beslutning om køb/udvikling.
+
+**S2-præcisering, 29. december 2026:** Fem oprindelige informationsområder (ikke fem spørgsmål) er genindført. [S2-screening](S2-SCREENING.md) er fremtidig forsøgsinstruks. [TEST-004](TEST-004-RESULT.md) gentester de ti syntetiske sager; TEST-003 er bevaret, men dens fem-spørgsmålsloft er ikke længere gældende. V1-regler, scoring, policy og senere gates bevares.
 
 ## 1. Grundbeslutninger og designprincipper
 
@@ -40,7 +42,7 @@ EH skal skabe værdi ud over den gratis direkte ansøgningsmulighed hos Patiente
 | Fase | Kunde / indgang | AI og automatisering (mål) | Menneskelig kontrol / afslutningsbetingelse |
 |---|---|---|---|
 | 1 — Kundeanskaffelse | Finder EH, ser relevant information og starter sikker kontakt; telefon/anden tilgængelig alternativ kanal | Registrér henvendelse; godkendt fagligt indhold og anonym/ikke-følsom kanalstatistik | Godkend offentligt indhold og markedsføring; tydelig identitet og indgang |
-| 2 — Screening | Ny sag, eksisterende sag eller tidligere afgørelse; fortæller historien én gang | Indledende interview; vælg relevante næste spørgsmål; strukturér fakta med kilde og status; identifikation af mangler og mulige frister; resumé | Afklar informationspligt og behandlingsgrundlag før helbredsoplysninger; gennemgå usikkerhed; ingen løfter eller automatisk afvisning |
+| 2 — Screening | Ny sag, eksisterende sag eller tidligere afgørelse; fortæller historien én gang | [S2-screening](S2-SCREENING.md): fem hovedområder, tværgående felter ved relevans, Smart Skip; strukturér fakta med kilde og status; V1-score og ansvarlig routing; ingen fast kvote på fem spørgsmål | Afklar informationspligt og behandlingsgrundlag før helbredsoplysninger; gennemgå usikkerhed; ingen løfter eller automatisk afvisning |
 | 3 — Samarbejdsbeslutning | Kunden modtager tilbud, spørgsmål, besked om faglig gennemgang eller alternativer | Forbered sag og forslag; opret arbejdskø samt udkast til svar | Ansvarlig medarbejder godkender tilbud/afslag, vilkår og eventuel henvisning; ingen endelig retlig konklusion fra AI |
 | 4 — Onboarding | Accepterer samarbejdsaftale; verificerer identitet efter behov; giver relevant fuldmagt | Eksisterende signeringsløsning, standard-beskeder, opgaver og sagsoprettelse | Kontroller aftale, legitim adgang, fuldmagtens omfang og status; EH's aftale adskilt fra Patienterstatningens fuldmagt og databehandlingsgrundlag |
 | 5 — Dokumenter & forberedelse | Leverer kun nødvendigt materiale sikkert | Registrér og kategorisér dokumenter; kildebaseret udtræk; tidslinje; konflikter; dokument- og opgavemangler; forslag til ansøgning | Kontrollér dokumentkilder og kritiske fakta; undgå dobbelt indhentning; Patienterstatningen indhenter selv relevant journalmateriale efter ansøgning |
