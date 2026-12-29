@@ -34,6 +34,8 @@ Genbrug [DOC-03 Scoring Engine v2.0](../03-scoring-engine.md), [Rulebook](../rul
 
 Interne routes: continue (forbered medarbejdervurdering), collect_more_information (målrettet), human_review_required (herunder frist, alvorlig skade/død, tidligere afgørelse, uklar bemyndigelse eller lav sikkerhed), guide_elsewhere_respectfully (klar non-fit; tillad rettelse), pause (bruger ønsker at stoppe). Ingen automatisk kundegodkendelse. Ved non-fit eller utilstrækkeligt ukendt domæne: score N/A fremfor opdigtning. 
 
+**Historisk forretningsmatrix og kommerciel vurdering:** Se [V1-REUSE-AND-MATRIX](V1-REUSE-AND-MATRIX.md). Bevar matrixen som dokumenteret business signal, adskilt fra aktiv V1-policy og fra de tre numeriske scorer; ukendt kommercielt potentiale må ikke tolkes som belyst lav værdi. TEST-004 afprøvede ikke den positive samarbejdsgren. Ingen nye point eller automatisk accept/afslag er indført.
+
 ## 4. Test og KPI
 
 [TEST-003-FIXTURE](TEST-003-FIXTURE.md) er historisk låst input; [TEST-003-RESULT](TEST-003-RESULT.md) bevaret som fem-spørgsmålsbaseline, ikke fremtidig S2-instruks. [TEST-004-RESULT](TEST-004-RESULT.md) viser gentest med fem områder, ekspliciteret feltstatus, V1-score og policy. Mål: korrekte nødvendige fakta og route, informationstab, unødige/gentagne spørgsmål, korrekt stop, review, ingen følsomme krav eller eksponering af interne scorer. Gennemsnitligt antal spørgsmål er observation, ikke beståelseskrav (med undtagelse af teknisk sikkerhedsnet). Separat blind og faglig test er fortsat påkrævet. Geografi og godkendelseskrav er uændrede.
