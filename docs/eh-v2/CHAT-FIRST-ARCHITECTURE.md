@@ -1,8 +1,8 @@
 # EH V2 — Chat-first og AI-agentarkitektur
 
-**Version:** 0.1 (forslag til afprøvning)  
+**Version:** 0.2 (forslag til afprøvning)  
 **Dato:** 29. december 2026  
-**Relateret:** [EH V2 virksomhedsblueprint](README.md)
+**Relateret:** [EH V2 virksomhedsblueprint](README.md) · [OpenAI-undersøgelse og dokument-først](OPENAI-EU-ASSESSMENT.md)
 
 ## 1. Ny idé
 
@@ -28,7 +28,7 @@ flowchart TD
     G --> S
 ```
 
-Én logisk AI Case Agent per sag, ikke en selvstændig agentinstallation per kunde. Den samme EU-baserede AI-tjeneste kan udføre mange afgrænsede opgaver på tværs af sager, men hver kørsel har ét autoriseret sags-ID og afgrænset kontekst.
+Én logisk AI Case Agent per sag, ikke en selvstændig agentinstallation per kunde. Den samme godkendte AI-tjeneste med patientdatabehandling begrænset til EØS og Schweiz kan udføre mange afgrænsede opgaver på tværs af sager, men hver kørsel har ét autoriseret sags-ID og afgrænset kontekst.
 
 Start med **én AI-motor, to chatroller og én baggrundsarbejdsform**:
 
@@ -46,7 +46,7 @@ Adgang og godkendelseskrav håndhæves i systemer/workflow/politik uden for prom
 - Én fælles modelintegration/AI-motor med sagsspecifik kontekst og rollebestemte instruktioner.
 - Brug opgaveprofiler for interview, dokumentanalyse, tidslinje, mangelliste, medarbejderresumé og svarudkast.
 - Vælg kontekst og værktøjer efter hændelse og rolle, ikke én enorm prompt med alle data.
-- En dokumentanalyse kan være et selvstændigt job eller anvende OCR i en godkendt EU-tjeneste; den behøver ikke en separat autonom agent.
+- En dokumentanalyse kan være et selvstændigt job eller anvende OCR i en godkendt tjeneste med patientdatabehandling i EØS og Schweiz; den behøver ikke en separat autonom agent.
 - Fordele: færre handoffs, ensartet faglig viden, mindre vedligeholdelse, kontrolleret omkostning og enklere fejlsøgning.
 
 ### B — Flere afgrænsede agenter (senere, kun hvis test viser værdi)
@@ -108,7 +108,7 @@ Brug kun fiktive V1-testcases. Start med 10–20 repræsentative scenarier (ny s
 
 - Kan en eksisterende dansk/EU sagsplatform tilbyde sikker kunde- og medarbejderchat, eller kan den integreres med en EU-baseret AI-platform?
 - Kan indbyggede workflows og tilladelser håndtere værktøjskald, kø, dokumenthændelser og menneskelig godkendelse uden egen platform?
-- Hvilken faktisk databehandling, modellicens og leverandørkæde opfylder EH's EU-only krav?
+- Hvilken faktisk databehandling, modellicens og leverandørkæde opfylder EH's EØS+Schweiz-only krav? Undersøg Enterprise Regulated, Healthcare og regional API (ingen af dem er endnu godkendt); undersøg også, om eksisterende dokument-/sagssystem kan stå for hele den følsomme behandling. En connector, der sender et uddrag til ChatGPT, er stadig databehandling. Se særskilt OpenAI-undersøgelse.
 - Hvilke opgaver kan automatiseres efter fiktiv test og faglig kontrol, og hvilke skal altid overgå til et menneske?
 - Hvordan verificeres de officielle myndighedskanaler, dokumenter, frister og sendemuligheder i praksis?
 
