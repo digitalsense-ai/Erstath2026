@@ -63,3 +63,5 @@ Ingen ny samtalekørsel eller ny scoreberegning; programmatisk læst scoretabell
 5. Uafklarede valg før aktivering: original Excel hvis den kan genfindes, præcis scorefortolkning (overlap, tidligere status, ukendte, afrunding), hvad der er "høj CV" i alle grene, hvordan medarbejder vurderer faktisk arbejdsindsats og samarbejdsform, godkendt prispolitik, juridisk/sikkerhedsmæssige krav og integrationer. Forslag, ikke truffet beslutning.
 
 **Ingen ændring af V1, scorevægte, pris, MitID/samtykke/fuldmagt-gates, produktionsstatus eller geografikrav.** Dokumentet er et review af kendte kilder, ikke en påstand om at hele historikken, Excel-arkets indhold eller alle regler er verificeret og testet.
+
+**Forsøgsopfølgning 29. december 2026:** [TEST-005-RESULT](TEST-005-RESULT.md) dokumenterer 14 faste matrix-/policyvektorer og otte originale V1 TC-filers første kundeturn, inklusive traceability-mangel (dublerede TC-numre). Ingen ny faglig regel eller uafhængig fuld dialogtest.
