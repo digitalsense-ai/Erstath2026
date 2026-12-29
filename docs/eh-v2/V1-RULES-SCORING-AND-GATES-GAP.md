@@ -1,0 +1,35 @@
+# EH V2 — Gap review efter TEST-001: V1-regler, scoring og identitets-/samtykkegates
+
+**Dato:** 29. december 2026  
+**Status:** Dokumenteret mangelanalyse efter Jans spørgsmål. Forslag til næste forsøgs scope, ikke implementeret eller godkendt driftsmodel. TEST-001 er bevaret uændret.
+
+## 1. Hvad blev faktisk anvendt?
+
+[TEST-001-RESULT](TEST-001-RESULT.md) dokumenterer en selvtest med syntetisk materiale i én ChatGPT-kontekst. [Instruks 0.1](AI-EMPLOYEE-TEST-INSTRUCTIONS.md) anvender udvalgte BRAIN-020-regler, PROMPT-002/003/004, kildebelæg, spørgsmål, nogle reviewtriggers og simulerede godkendelser. Den beregnede **ikke** Case Strength, Information Quality, Commercial Value eller samlet Lead Score. Den afprøvede **ikke** systematisk alle V1-regler, confidence, acceptance-/routing-policy, alle 13 Decision Cards eller faktisk MitID/fuldmagt/samtykke. Ingen dokumenteret acceptbeslutning eller uafhængig faglig validering. G02 er alene et konstrueret gate-input. Ingen teknisk håndhævelse af adgang eller integrationer.
+
+## 2. Bevar V1 som forretningsmæssig grundmodel
+
+| Område | Autoritativ V1-kilde til gennemgang | V2-gap |
+|---|---|---|
+| AI Case Brain | [BRAIN-000](../ai-case-brain/BRAIN-000-ai-case-brain-index.md), [BRAIN-020](../ai-case-brain/BRAIN-020-first-50-mvp-rules-catalog.md) | Udvalgte regler anvendt; FULD relevant regel-evaluering og registrering af triggered/not applicable/unknown ikke udført |
+| Rulebook | [RULEBOOK-000](../rulebook/RULEBOOK-000-index.md) | 14 regelgrupper og langsigtet mål 150–250 regler; faktisk antal og fuld dækning endnu ikke optalt/verificeret. Gennemgå alle relevante regler, versionsstatus og V2-konflikter, ikke kun udvalgte |
+| Scoring Engine v2.0 | [DOC-03](../03-scoring-engine.md) | Intet komponentregnskab, score eller dokumenteret confidence i TEST-001. Vægtning: Case Strength 50%, Information Quality 20%, Commercial Value 30%. Ingen point opfindes; gem kilde, komponent, version, confidence, forudsætninger og mangler. Uklare regler om valg/stabling, afgrænsning eller afrunding skal afklares, ikke improviseres |
+| Accept og routing | [DOC-31](../31-acceptance-and-routing-architecture.md), [DEC-000](../../decisions/DEC-000-decision-catalog.md), [POL-001](../../policies/POL-001-acceptance-policy.md), [POL-002](../../policies/POL-002-routing-policy.md) | Ingen samlet eksplicit gennemgang af beslutningspakke. Samme faglige/forretningsmæssige kriterier bevares, men AI foreslår; et menneske godkender væsentlige beslutninger |
+| Identity/consent/document readiness | [DEC-009](../../decisions/DEC-009-identity-gate.md), [DEC-010](../../decisions/DEC-010-consent-gate.md), [DEC-011](../../decisions/DEC-011-document-readiness.md), [POL-004](../../policies/POL-004-identity-and-consent-policy.md) | Kun simuleret G02. Skel identitetsstatus, relation/autorisation, behandlingsgrundlag/information, særskilt aftale, relevant samtykke og specifik fuldmagt, dokumentadgang og signering. Ingen antagelse om gennemført MitID |
+| Kunderejse og operationelle KPI'er | [DOC-17](../17-user-journey.md) | Genbrug målepunkter: konvertering, start/gennemførsel af screening, antal spørgsmål, kontaktoplysninger, kvalificering, review-rate, senere MitID-/fuldmagtskonvertering, dokumentupload, reviewgodkendelse og aktive sager. Ingen målt konverteringsrate fra en enkelt konstrueret case |
+
+V1 har forskellige generationer: [PROMPT-03](../../prompts/03-score-engine-prompt.md) og [PROMPT-06](../../prompts/06-case-category-prompt.md) er ældre scorings-/A–D-routingdesign. DOC-03 v2.0 og DOC-31 v2.0 siger udtrykkeligt, at direkte score-til-REJECTED/MITID_PENDING/DOCUMENTS_PENDING er superseded. Den nye model anvender scores + confidence + fakta + informationskvalitet + acceptpolitik + review + relevante gates. Bevar historiske dokumenter; brug den nyeste kanoniske beslutningsmodel som testkandidat efter faglig gennemgang, og registrér konflikter. POL-001/POL-004 og Decision Cards er drafts, ikke produktionsgodkendte. Kommerciel score er intern forretningsprioritering, ikke medicinsk/juridisk afgørelse eller automatisk afvisning. Ingen patientdata i GitHub eller uautoriseret ChatGPT.
+
+## 3. Foreslået næste test — EH Brain og obligatoriske gates
+
+A. Frys input før scoring (kun konstrueret materiale). Gennemgå BRAIN-020, relevante fulde Rulebook-grupper, DOC-03 og Decision/Policy Pack; registrér hver relevant regel med versionskilde, faktakilde og result (triggered/not triggered/not applicable/unknown). Hold kundeoplyste, dokumentunderstøttede og menneskeligt kontrollerede fakta adskilt. Brede regelgrupper kan fravælges med begrundelse, aldrig lydløst. Gennemgå konflikter og uafklarede scoringsregler før facit låses.
+
+B. Udarbejd et fuldt internt screeningskort med sagsklassifikation, Case Strength-komponenter, Information Quality-komponenter, Commercial Value-komponenter, samlet score efter 50/20/30-vægtning, confidence, kilde, mangler, dokumentstatus, reviewtriggers, acceptpolitik, anbefalet handling, medarbejdergodkendelse, brugerbesked og auditlog. Vis ikke score til kunden. Scoren er et prioriteringssignal, ikke en vinderchance. Gør regnestykke deterministisk og reproducerbart med standardværktøj (fx regneark), ingen ny softwareplatform nødvendig. Afgrænsning af ukendte og uafklarede regler skal fremgå eksplicit, ikke tilfældige decimaler.
+
+C. Test mindst fire udfald: relevant sag til videre gennemgang, manglende oplysninger, human review (herunder lav confidence/tidligere afgørelse/alvorlig skade/modstrid), ikke-fit med respektfuld vejledning og menneskelig beslutning. En høj score må ikke omgå review eller gates; en lav score må ikke alene afvise. Test den første syntetiske sag igen med korrekt pre-accept snapshot (ingen læk af senere afgørelse til screening); separat facit og reviewer.
+
+D. Test MitID og andre gates som separate statusændringer, ikke G02 som samlet facit: ikke påkrævet endnu, krævet med konkret formål, venter, simuleret succes, fejl/afbrudt, relation/fuldmagt uafklaret, relevant samtykke/autorisation mangler eller tilbagekaldt, sikker dokumentadgang og overgang til aktiv sag. Ingen aktiv sag, dokumentadgang eller afsendelse må ske uden de relevante, teknisk håndhævede gates. Kunde udfører selv identitets-/signeringshandling i en senere godkendt standardløsning; AI må kun oprette forespørgsel og læse pålideligt verificeret status, aldrig håndtere MitID-koder eller foregive succes. Ingen integration, leverandørvalg eller køb i dette forsøg. Lovligt behandlingsgrundlag/information og sikker kanal skal være afklaret før reelle helbredsoplysninger; samtykke/fuldmagt er ikke det samme. EØS+Schweiz-kravet er uændret.
+
+E. Registrér dækning mod V1-testkatalog (100 business cases), versioner og eksplicitte afvigelser. Vælg repræsentative tests, udvid til hele relevante sæt før release. Uafhængig faglig review og tekniske tests er nødvendige før rigtig patientdata.
+
+Ingen af disse nye checks er kørt i gap reviewet. Der er ikke foretaget ændring af V1, scorevægtning, beslutningsregler, datakrav eller eksisterende TEST-001.
