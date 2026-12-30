@@ -1,6 +1,6 @@
 # EH V2 — virksomhedsblueprint
 
-**Version:** 0.6 (arbejdsgrundlag)  
+**Version:** 0.7 (arbejdsgrundlag)  
 **Dato:** 30. december 2026  
 **Status:** ChatGPT-first udviklingsretningen er besluttet af Jan; øvrige designforslag afventer afprøvning og produktionsgodkendelse.
 
@@ -22,7 +22,7 @@ V1 bevares uændret i repository. V2 har sit eget dokumentationsspor i denne map
 
 **Beslutning, kundens valg efter S2 (30. december 2026):** Jan har godkendt, at tilstrækkelig kort screening ender i et foreløbigt relevanssignal og, når policy tillader det, kundens valg om EH-hjælp, selv at gå videre eller tænke over det. Først ved EH-valg fortsættes klargøring efter V1; valget er ikke en indgået samarbejdsaftale. EH's forretningsfit er ikke kundens erstatningsret; henvis neutralt videre efter relevant policy og godkendelse. [S2 v1.2](S2-SCREENING.md). Jan har gennemgået V1's Vercel-designflow; behold designet og funktionerne som acceptgrundlag, undgå nye features/egen systemudvikling, og kortlæg standardfunktioner/integrationer. [Kunderejsen trin 4–5](V1-CUSTOMER-JOURNEY.md) beskriver genbrug af V1's klargørings- og samarbejdsflow; ikke produktionsgodkendt leverandøropsætning.
 
-**Arbejdspunkt efter TEST-006:** [Interaktiv S2-test](TEST-006-RESULT.md) bevaret som historisk resultat; nye dialogændringer er endnu ikke gentestet. S2 justeres løbende i senere afprøvning af kunderejsen. Genbrug de eksisterende V1-kunde- og medarbejderrejser, se [DOC-17](../17-user-journey.md), [UX-001](../ux/UX-001-user-journey-overview.md) og [Module 4](../../frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md). [Kunderejsen fra V1 som chat-first arbejdsgrundlag](V1-CUSTOMER-JOURNEY.md) kortlægger de ti oprindelige kundetrin, herunder kundens valg og V1's klargørings-/samarbejdsflow. Næste: trin 6–10 og medarbejderrejsen, derefter konkret system-/integrationsafklaring. V2-systemmapping er et arbejdsudkast. Ingen nye agentkørsler, automatiseringer eller produktionsgodkendelse.
+**Arbejdspunkt efter TEST-006:** [Interaktiv S2-test](TEST-006-RESULT.md) bevaret som historisk resultat; nye dialogændringer er endnu ikke gentestet. S2 justeres løbende i senere afprøvning af kunderejsen. Genbrug de eksisterende V1-kunde- og medarbejderrejser, se [DOC-17](../17-user-journey.md), [UX-001](../ux/UX-001-user-journey-overview.md) og [Module 4](../../frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md). [Kunderejsen fra V1 som chat-first arbejdsgrundlag](V1-CUSTOMER-JOURNEY.md) kortlægger de ti oprindelige kundetrin, herunder kundens valg og V1's klargørings-/samarbejdsflow. Alle 20 V1-UAT-trin er nu funktionelt kortlagt i [V1 end-to-end systemmapping](V1-END-TO-END-SYSTEM-MAPPING.md): kunde- og medarbejderrejse, minimumskrav til systemsammensætning, rolle-/datagrænser og tre integrationsflows. Næste: konkret leverandør-/integrationsverifikation, OpenAI's EØS+Schweiz-gate og fiktiv connector-demo med V1-acceptgrundlag. Systemmapping er et arbejdsgrundlag, ikke bevis for faktisk produktfit eller drift. Ingen nye agentkørsler, automatiseringer eller produktionsgodkendelse.
 
 ## 1. Grundbeslutninger og designprincipper
 
