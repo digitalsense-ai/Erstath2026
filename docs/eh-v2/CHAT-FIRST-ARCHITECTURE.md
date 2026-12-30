@@ -1,7 +1,7 @@
 # EH V2 — Chat-first og AI-agentarkitektur
 
-**Version:** 0.3 (forslag til afprøvning)  
-**Dato:** 29. december 2026  
+**Version:** 0.4 (forslag til afprøvning)  
+**Dato:** 30. december 2026  
 **Relateret:** [EH V2 virksomhedsblueprint](README.md) · [OpenAI-undersøgelse og dokument-først](OPENAI-EU-ASSESSMENT.md) · [ChatGPT-first arbejdsmodel](CHATGPT-OPERATING-MODEL.md)
 
 ## 1. Ny idé
@@ -106,8 +106,8 @@ Brug kun fiktive V1-testcases. Start med 10–20 repræsentative scenarier (ny s
 - Nul tolererede uautoriserede handlinger, datalækager mellem sager eller automatisk afvisning i pilotkriterierne; øvrige kvalitets-/tidstærskler besluttes efter baseline. Hvis kvalitet eller leverandørintegrationsmuligheder er utilstrækkelige, ændres arbejdsgangen før pilot.
 - Sammenlign A og eventuelt B på samme fiktive testgrundlag. Mål kvalitet, antal manuelle indgreb, svar-/arbejdstid, omkostning, revisionsspor og fejl. Vælg den enkleste løsning, der består.
 
-### S2 i kunde-chatten (præcisering 29. december 2026)
-Kunde-chatten følger [S2-screening](S2-SCREENING.md): fem oprindelige informationsområder + relevante V1-udvidelser, fri beskrivelse, Smart Skip og mindst mulig nødvendig afklaring. Fem er antallet af områder, ikke et spørgsmålsloft. V1-score og ansvarlig routing internt; identitet, fuldmagt, dokumentadgang og formel accept er senere separate beslutninger. [Gentest af ti syntetiske cases](TEST-004-RESULT.md). Ingen patientdata eller produktionsgodkendelse.
+### S2 i kunde-chatten (opdateret 30. december 2026)
+Kunde-chatten følger [S2-screening](S2-SCREENING.md): fem oprindelige informationsområder + relevante V1-udvidelser, fri beskrivelse, Smart Skip og mindst mulig nødvendig afklaring. Fem er antallet af områder, ikke et spørgsmålsloft. Tilbyd dynamiske, neutrale svarvalg direkte i chat (inkl. fritekst/ved ikke/andet), hvor de hjælper; ikke en fast formular. AI vælger næste spørgsmål ud fra beslutningsværdi og giver et foreløbigt relevanssignal tidligt. Manglende information afklares af AI som udgangspunkt; eventuelt obligatorisk review flagges uden at gøre almindelig afklaring til en overdragelse. V1's otte spørgsmål er i V2 et friktionssignal, ikke automatisk stop. Stop når yderligere svar ikke gør en forskel eller policy kræver det. Bevar samme kundedialog, også ved senere faser; sikre standardvisninger til dokumenter, identifikation og godkendelser efter behov. V1-score og ansvarlig routing internt; identitet, fuldmagt, dokumentadgang og formel accept er senere separate beslutninger. [Gentest af ti syntetiske cases](TEST-004-RESULT.md). Ingen patientdata eller produktionsgodkendelse.
 
 ## 8. Åbne spørgsmål
 
