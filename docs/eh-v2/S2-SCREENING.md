@@ -1,7 +1,7 @@
 # EH V2 — S2: første kundedialog og minimums-screening
 
-**Version:** 1.1 (forsøgsgrundlag) · **Dato:** 30. december 2026  
-**Beslutning:** Jan har præciseret og godkendt, at S2 er fem oprindelige hovedområder, ikke maks. fem spørgsmål. Den tidligere TEST-003-forudsætning er superseded; historikken bevares. Jan har 30. december 2026 godkendt vejledende svarmuligheder og AI-afklaring før unødvendig medarbejderoverdragelse. Ingen produktionsgodkendelse.
+**Version:** 1.2 (forsøgsgrundlag) · **Dato:** 30. december 2026  
+**Beslutning:** Jan har præciseret og godkendt, at S2 er fem oprindelige hovedområder, ikke maks. fem spørgsmål. Den tidligere TEST-003-forudsætning er superseded; historikken bevares. Jan har 30. december 2026 godkendt vejledende svarmuligheder og AI-afklaring før unødvendig medarbejderoverdragelse. Jan har desuden godkendt kundens valg mellem videre hjælp fra EH og selv at fortsætte som det første egentlige beslutningspunkt efter S2. Ingen produktionsgodkendelse.
 
 ## 1. Historisk forretningslogik og nyere V1
 
@@ -35,6 +35,20 @@ Genbrug V1 [DOC-28](../28-ai-guided-screening-flow.md): AI tilbyder få, relevan
 ### To adskilte niveauer
 
 S2 = hurtig intern relevansvurdering ud fra fem områder. Uddybning, dokumenter, detaljeret arbejdsevne/økonomi, sagsoprettelse og verificering = næste relevante fase, medmindre en oplysning faktisk er nødvendig for forsvarlig S2-triage. En AI-anbefaling om at gå videre er ikke et tilsagn om samarbejde. Fortsæt samme samtale efter S2, hvor næste gate tillader det; kunden skal ikke genfortælle historien.
+
+### S2-afslutning: kundens valg (godkendt 30. december 2026)
+
+Når den nødvendige information om de fem områder er belyst, anvendes V1's eksisterende regler, scorer, historiske forretningsmatrix, informationskvalitet, confidence og aktuelle V1-policy/review. Hold potentiel faglig relevans adskilt fra EH's forretningsmæssige egnethed. Der er ikke indført nye point, acceptgrænser eller priser. Afklar kun yderligere, hvis det kan ændre det foreløbige næste skridt.
+
+| Situation | Kundeoplevelse og intern handling |
+|---|---|
+| Relevant nok til at undersøge videre, og EH kan ansvarligt tilbyde næste afklarende trin | Forklar kort, hvorfor forløbet virker relevant, med forbehold. Valg: "Jeg ønsker hjælp fra ErstatningsHjælp", "Jeg ønsker selv at gå videre", "Jeg vil tænke over det". Valget af EH er en tilkendegivelse om videre klargøring/vurdering, ikke en bindende aftale eller accept af repræsentation. |
+| Potentielt relevant, men opfylder ikke godkendte EH-samarbejdskriterier | Efter nødvendig godkendelse: forklar, at EH ikke kan tilbyde hjælp ud fra de oplysninger/policy; ikke at kunden ikke kan få erstatning. Vejled om selv at fortsætte eller anden relevant hjælp. Ukendt CV er ikke bevis for lav CV. |
+| Mangler afgørende information | Fortsæt AI-dialogen målrettet, hvis kunden kan afklare det. |
+| Obligatorisk faglig gennemgang | Bevar reviewflag og blokér afhængige beslutninger; fortsæt kun sikker relevant indsamling hvis policy tillader det. Ingen automatisk afvisning. |
+| Klart uden for EH's område | Respektfuld vejledning efter DEC-012/POL-001/002/005; tillad rettelse og efterlev godkendelseskrav. Ingen afgørelse om erstatningsret. |
+
+Ved frivilligt valg af selvbetjening: giv relevant neutral vejledning; ved ny patientskadesag henvis til [Patienterstatningens officielle gratis ansøgningsmulighed](https://patienterstatningen.dk/soeg-erstatning/soeg-erstatning-online) (ved allerede eksisterende sag/afgørelse: vejled til relevant officiel proces, uden automatisk juridisk konklusion). Ingen yderligere onboarding, dokumentanmodning, CPR, MitID, fuldmagt eller pres for EH-samarbejde. Ved pause: forklar hvordan kunden kan fortsætte, uden unødigt kontaktkrav. Bevar kun nødvendige status- og revisionsoplysninger efter godkendt privacy/retention. Adskil kundens frivillige valg fra EH's interne route. Ved valg af EH: genbrug alle indsamlede fakta og fortsæt V1's [Module 4–5-arbejdsgang](V1-CUSTOMER-JOURNEY.md) efter gældende review og gates. Registrér valget og næste handling med kilde/tidspunkt (i forsøg kun fiktivt). Ingen ny automatisering eller formel klientaccept.
 
 ## 3. Scoring og beslutningsgrundlag (ikke ny scoremodel)
 
