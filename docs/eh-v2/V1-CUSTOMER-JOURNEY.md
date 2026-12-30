@@ -1,6 +1,6 @@
 # EH V2 — Kunderejsen fra V1 som chat-first arbejdsgrundlag
 
-Version 0.2 · 30. december 2026 · S2-kundens valg godkendt af Jan. V1-genbrug og systemmapping er arbejdsgrundlag; ingen ny produktionsgodkendelse.
+Version 0.3 · 30. december 2026 · S2-kundens valg godkendt af Jan. V1-genbrug og systemmapping er arbejdsgrundlag; ingen ny produktionsgodkendelse.
 
 ## Udgangspunkt
 
@@ -62,13 +62,13 @@ M4-blueprintet inkluderer funktioner, ikke nødvendigvis skærmrækkefølge. V1'
 - Eksisterende identitets- og underskrifts-/fuldmagtsfunktioner og officielle myndighedskanaler; ingen automatisk myndighedsafsendelse uden verificeret kanal og menneskelig godkendelse.
 - Kun den minimale nødvendige forbindelse mellem disse. Foreslået mapping er ikke bevis for, at valgte produkter allerede kan integreres. Verificér EØS+Schweiz for hele patientdatakæden, adgang, samtykke, logs, retention og leverandørgodkendelser før rigtig drift. Brug fiktive data indtil da.
 
-Næste arbejdsopgave: kortlæg de eksisterende V1 trin 6–10 og medarbejderrejsen til de samme systemfunktioner. Når hele funktionsmappingen er færdig, vælg og verificér de få standardløsninger (ikke ny designrunde). Afprøv derefter flowet med fiktive cases; ingen nye tests kørt denne gang.
+De resterende kundetrin 6–10 og alle ti medarbejdertrin er nu kortlagt i [V1 end-to-end systemmapping](V1-END-TO-END-SYSTEM-MAPPING.md). Næste arbejdsopgave er verificering af de få standardløsninger og konkrete integrationer ud fra funktionskortet (ikke ny designrunde). Afprøv derefter flowet med fiktive cases; ingen nye tests kørt.
 
 ## Videre arbejdsrækkefølge
 
 1. Kundetrin 1–3: kundens valg godkendt; test senere med syntetiske, uafhængigt bedømte cases.
 2. Trin 4–5: V1 Module 4 og samarbejdsflow funktionelt kortlagt ovenfor; behold designet, afklar kun åbne gates og konkrete systemintegrationer.
-3. Trin 6–10: genbrug Min sag, kundens opgaver, dokumenter, indsendt/ventestatus, afgørelse og afslutning.
-4. Genbrug medarbejderrejsens ti trin fra samme Sprint 1-UAT: arbejdskø, sagsdetalje, sagsmotor, tidslinje, næste handling, afventer kunde, klar til indsendelse, opfølgning, afgørelse, afslutning. Kortlæg det til medarbejderchat + eksisterende sags-/dokumentfunktioner efter kunderejsen. Ingen ny softwareudvikling eller agentaktivering.
+3. Trin 6–10: funktionelt kortlagt i [systemmapping](V1-END-TO-END-SYSTEM-MAPPING.md).
+4. Alle ti medarbejdertrin fra Sprint 1-UAT er tilsvarende funktionelt kortlagt i [systemmapping](V1-END-TO-END-SYSTEM-MAPPING.md). Næste: verificér produktfit, region, pris og konkret integration. Ingen ny softwareudvikling eller agentaktivering.
 
 Åbne emner: konkret kundens indgang og sikker chatplatform, præcis pris/vilkår og klientstart, identitets- og fuldmagtskrav, data-/værktøjsgodkendelser, relevant systemvalg, faglig godkendelse af routes. V2-arbejdsudkastet er ikke godkendelse af disse.
