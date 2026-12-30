@@ -1,8 +1,10 @@
 # EH V2 — virksomhedsblueprint
 
-**Version:** 0.8 (arbejdsgrundlag)  
+**Version:** 0.9 (arbejdsgrundlag)  
 **Dato:** 30. december 2026  
 **Status:** ChatGPT-first udviklingsretningen er besluttet af Jan; øvrige designforslag afventer afprøvning og produktionsgodkendelse.
+
+**EH Agent 1.0, 30. december 2026:** Jan har godkendt at klargøre én privat ChatGPT Workspace Agent til syntetisk test. [Agentkonfiguration](EH-AGENT-1.0.md) og [versionslåst V1/V2-vidensmanifest](EH-AGENT-1.0-KNOWLEDGE-MANIFEST.md) er gemt. Konfigurationen genbruger V1's 14 regelgrupper, AI Case Brain, DOC-03-scoring, historisk matrix, DEC/POL, alle 20 rejsetrin og V2's S2-præciseringer. Faktisk agentoprettelse afventer adgang til agentbygger (browseren er ikke logget ind); kildeindlæsning, Preview og test er ikke kørt. Ingen nye connector-rettigheder, live drift, patientdata, tidsplan, indkøb eller ændret forretningslogik.
 
 ## Formål og forhold til EH V1
 
