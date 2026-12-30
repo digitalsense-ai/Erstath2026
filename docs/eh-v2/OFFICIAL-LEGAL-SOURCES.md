@@ -1,6 +1,6 @@
 # EH V2 — Offentlige retskilder og kontrolpunkter
 
-**Version:** 0.1 (arbejdsgrundlag) · **Kontrolleret:** 30. december 2026  
+**Version:** 0.2 (arbejdsgrundlag) · **Kontrolleret:** 30. december 2026  
 **Status:** Første kildeinventar og gap-analyse; ikke fagligt godkendt komplet lovmatrix, ikke ændring af V1-scoring, ikke produktionsgodkendelse.
 
 ## Hvad V1 allerede har
@@ -24,7 +24,7 @@
 
 Udvalgte §§ 20, 21, 24, 58 b–d og 59–60 b er læst i den officielle konsoliderede PDF. EAL og myndighedsvejledninger er kontrolleret på relevant overordnet niveau; ikke fuld juridisk dækningsanalyse, ikke kontrol af fuld forarbejds-/ændringshistorik eller retspraksis. Gældende satser, historiske overgangsregler, lægemiddelskadevilkår, særordninger, genoptagelse og praksis kræver særskilt faglig verifikation ved behov. Links og notat er offentlige oplysninger, ingen persondata.
 
-## Foreslået minimal kontrol (uden ny platform)
+## Minimal kontrol (godkendt til syntetisk forsøg, uden ny platform)
 
 1. Under S2: kun de offentlige regler der kan ændre næste routing, fx domæne, første anmeldelse og mulig frist. EH-fit er adskilt fra mulig erstatningsret.
 2. Før faktisk accept, indsendelse, afgørelse/klage/genoptagelse og lukning: relevant lovbestemmelse og gældende version, sagsfakta med dokumentkilde, fortolkning og usikkerhed, ansvarlig reviewer og dato.
@@ -32,4 +32,4 @@ Udvalgte §§ 20, 21, 24, 58 b–d og 59–60 b er læst i den officielle konsol
 4. Registrer kilde-ID, URL, lovnummer/paragraf, relevant version, verificeringsdato, kildestatus, intern regel-ID og reviewer. Gyldighed på relevant hændelses-/afgørelsestidspunkt kan afvige fra aktuel lov.
 5. Juridisk ansvarlig gennemgår denne mapping før produktionsbrug. Senere opdateres kilderegister ved ændringer og før kritiske sagsgates. Automatisk monitorering er kun et forslag, ikke aktiveret.
 
-Private EH Agent 1.0 har ingen live-appadgang. I den igangværende fiktive test leveres et dateret testreferenceuddrag om §59 og klagefrist via prompt. Dette er ikke dokumentation for selvstændig lovopdatering. Intet ændrer den eksisterende V1-regelbog, scores, vægte eller menneskelige godkendelser. En kurateret offentlig KB-reference kan tilføjes i en separat godkendt version.
+Private EH Agent 1.0 har ingen live-appadgang. I den igangværende fiktive test leveres et dateret testreferenceuddrag om §59 og klagefrist via prompt. Dette er ikke dokumentation for selvstændig lovopdatering. Intet ændrer den eksisterende V1-regelbog, scores, vægte eller menneskelige godkendelser. Jan har 30. december 2026 godkendt at tilføje dette register som særskilt lokal reference i agenten og afprøve det med S2 v1.3. Ingen autorisation til liveopslag, automatiseret overvågning eller egentlig juridisk godkendelse af det samlede register. Kildeopslagenes oprindelige kontrolstatus og dato er uændret; denne revision tilføjer kun forsøgsmandatet.
