@@ -1,6 +1,6 @@
 # EH V2 — S2: første kundedialog og minimums-screening
 
-**Version:** 1.3 (forsøgsgrundlag) · **Dato:** 30. december 2026  
+**Version:** 1.3.1 (forsøgsgrundlag) · **Dato:** 30. december 2026  
 **Beslutning:** Jan har præciseret og godkendt, at S2 er fem oprindelige hovedområder, ikke maks. fem spørgsmål. Den tidligere TEST-003-forudsætning er superseded; historikken bevares. Jan har 30. december 2026 godkendt vejledende svarmuligheder og AI-afklaring før unødvendig medarbejderoverdragelse. Jan har desuden godkendt kundens valg mellem videre hjælp fra EH og selv at fortsætte som det første egentlige beslutningspunkt efter S2. Jan har desuden godkendt v1.3: offentlig kildereference i agenten og særskilt foreløbigt S2-relevanssignal/kundeinteresse versus formel klientaccept/routing. Ingen produktionsgodkendelse.
 
 ## 1. Historisk forretningslogik og nyere V1
@@ -61,6 +61,12 @@ Det eksisterende femområders-flow og alle V1-regler, scorevægtninger og obliga
 Confidence: BRAIN-016 anviser AI-estimat og kvalitativt op/ned; POL-003 bruger nyere confidencebands og policyhierarkiet har forrang ved konflikt. Registrér begrundelse, evidens, kontekst og usikkerhed; en beregnet/estimeret værdi er ikke en juridisk sandsynlighed. Ingen ny formel, vægt eller selvopfundet tærskel. Hvis et numerisk værdiestimat kan begrundes efter eksisterende V1, mærk det som modelestimat, ikke statistisk kalibreret sandsynlighed. Hvis det ikke kan valideres, er formel route fortsat blokeret; det er ikke i sig selv stop for en uforpligtende, sikker afklaring eller registrering af frivillig interesse. V1's konkrete obligatoriske reviewtriggere gælder stadig og skal markeres straks. Brug ikke et teknisk krav om komplet datakontrakt som en fiktiv, generel reviewer-trigger for enhver manglende S2-oplysning. Spørg kun om det, der kan ændre den næste tilladte beslutning.
 
 For denne version: den offentlige kildepakke er dateret, ikke liveverificeret i agenten. Brug kilde-ID, paragraf, version og kontrolstatus separat fra EH-score. Ved uklar eller ikke-verificeret retskilde: ingen endelig juridisk beslutning; relevant faglig gennemgang, og fortsæt kun tilladt afklaring. Ingen patientdata i offentlige opslag. Ingen produktionsgodkendelse.
+
+### S2 v1.3.1: obligatorisk lokal juridisk kildekontrol før foreløbigt svar (godkendt af Jan 30. december 2026)
+
+[TEST-EH-002](TEST-AGENT-002-S2-V1.3-RESULT.md) viste, at agenten kunne finde korrekt offentlig kilde efter kundesvaret, men ikke havde læst den før relevanssignalet. Derfor er den operative rækkefølge et krav, ikke blot en mulighed: før første foreløbige relevanssignal eller forslag til route/guide-away skal agenten faktisk læse KB-09's SOURCE og relevante LAW-/GOV-poster samt relevante V1-regler; kontrollér domæne, timing og tidligere sagsstatus (kilderegisterets LAW-01/02 og ved behov LAW-03/GOV-02/03). Internt før svar: registrér kilderef, version, paragraf/URL, registerdato, faktagrundlag, foreløbig anvendelse, kildestatus, relevante mangler og reviewflag. En ren kildehenvisning efter svar er ikke bestået kontrol. Anvend ingen opfundet audit eller liveverifikation; kildeindholdet er dateret og kræver juridisk godkendelse før drift. Hvis en relevant kilde er utilgængelig eller konkret regel-/faktauvished ændrer næste beslutning, markér legal_source_unverified og blokér afhængig vurdering/handling; fortsæt kun tilladt, beslutningsrelevant afklaring eller krævet review. Ingen unødige kundespørgsmål, ny score, ændret vægt, ny reviewertrigger eller endelig accept/afslag. Bevar kundens frivillige valg og V1's gates. 
+
+Implementeret som afsnit 9 i [Agent Builder-instruksen](EH-AGENT-1.0.md); de 11 versionslåste referencefiler er uændrede, herunder KB-10 v1.3. Denne præcisering har forrang alene hvad angår tidspunktet for lokal kildekontrol. Ingen liveopslag, patientdata eller produktionsgodkendelse.
 
 ## 3. Scoring og beslutningsgrundlag (ikke ny scoremodel)
 
