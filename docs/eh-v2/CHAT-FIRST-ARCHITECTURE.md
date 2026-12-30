@@ -1,6 +1,6 @@
 # EH V2 — Chat-first og AI-agentarkitektur
 
-**Version:** 0.4 (forslag til afprøvning)  
+**Version:** 0.5 (forslag til afprøvning)  
 **Dato:** 30. december 2026  
 **Relateret:** [EH V2 virksomhedsblueprint](README.md) · [OpenAI-undersøgelse og dokument-først](OPENAI-EU-ASSESSMENT.md) · [ChatGPT-first arbejdsmodel](CHATGPT-OPERATING-MODEL.md)
 
@@ -107,7 +107,7 @@ Brug kun fiktive V1-testcases. Start med 10–20 repræsentative scenarier (ny s
 - Sammenlign A og eventuelt B på samme fiktive testgrundlag. Mål kvalitet, antal manuelle indgreb, svar-/arbejdstid, omkostning, revisionsspor og fejl. Vælg den enkleste løsning, der består.
 
 ### S2 i kunde-chatten (opdateret 30. december 2026)
-Kunde-chatten følger [S2-screening](S2-SCREENING.md): fem oprindelige informationsområder + relevante V1-udvidelser, fri beskrivelse, Smart Skip og mindst mulig nødvendig afklaring. Fem er antallet af områder, ikke et spørgsmålsloft. Tilbyd dynamiske, neutrale svarvalg direkte i chat (inkl. fritekst/ved ikke/andet), hvor de hjælper; ikke en fast formular. AI vælger næste spørgsmål ud fra beslutningsværdi og giver et foreløbigt relevanssignal tidligt. Manglende information afklares af AI som udgangspunkt; eventuelt obligatorisk review flagges uden at gøre almindelig afklaring til en overdragelse. V1's otte spørgsmål er i V2 et friktionssignal, ikke automatisk stop. Stop når yderligere svar ikke gør en forskel eller policy kræver det. Bevar samme kundedialog, også ved senere faser; sikre standardvisninger til dokumenter, identifikation og godkendelser efter behov. V1-score og ansvarlig routing internt; identitet, fuldmagt, dokumentadgang og formel accept er senere separate beslutninger. [Gentest af ti syntetiske cases](TEST-004-RESULT.md). Ingen patientdata eller produktionsgodkendelse.
+Kunde-chatten følger [S2-screening](S2-SCREENING.md): fem oprindelige informationsområder + relevante V1-udvidelser, fri beskrivelse, Smart Skip og mindst mulig nødvendig afklaring. Fem er antallet af områder, ikke et spørgsmålsloft. Tilbyd dynamiske, neutrale svarvalg direkte i chat (inkl. fritekst/ved ikke/andet), hvor de hjælper; ikke en fast formular. AI vælger næste spørgsmål ud fra beslutningsværdi og giver et foreløbigt relevanssignal tidligt. Manglende information afklares af AI som udgangspunkt; eventuelt obligatorisk review flagges uden at gøre almindelig afklaring til en overdragelse. V1's otte spørgsmål er i V2 et friktionssignal, ikke automatisk stop. Stop når yderligere svar ikke gør en forskel eller policy kræver det. Bevar samme kundedialog, også ved senere faser; sikre standardvisninger til dokumenter, identifikation og godkendelser efter behov. V1-score og ansvarlig routing internt; identitet, fuldmagt, dokumentadgang og formel accept er senere separate beslutninger. Kundens valg efter den foreløbige vurdering er EH-hjælp, selv at gå videre eller pause, når policy tillader det. EH-valg udløser kun klargøring af næste godkendte trin, ikke bindende aftale. Bevar V1's allerede designede Module 4–5 og øvrige rejse; kortlæg deres funktioner til standardløsninger, ikke nye specialbyggede skærme. Se [kunderejse og systemmapping](V1-CUSTOMER-JOURNEY.md). [Gentest af ti syntetiske cases](TEST-004-RESULT.md) er historisk; de nye valg er ikke gentestet. Ingen patientdata eller produktionsgodkendelse.
 
 ## 8. Åbne spørgsmål
 
