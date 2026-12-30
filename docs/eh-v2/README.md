@@ -1,7 +1,7 @@
 # EH V2 — virksomhedsblueprint
 
-**Version:** 0.4 (arbejdsgrundlag)  
-**Dato:** 29. december 2026  
+**Version:** 0.5 (arbejdsgrundlag)  
+**Dato:** 30. december 2026  
 **Status:** ChatGPT-first udviklingsretningen er besluttet af Jan; øvrige designforslag afventer afprøvning og produktionsgodkendelse.
 
 ## Formål og forhold til EH V1
@@ -18,7 +18,9 @@ V1 bevares uændret i repository. V2 har sit eget dokumentationsspor i denne map
 
 **V1-genbrug inkl. beslutningsmatrix:** [V1-REUSE-AND-MATRIX](V1-REUSE-AND-MATRIX.md) dokumenterer historiske forretningsmatrixer, aktuelle V1-score-/policyversioner, chat frem for formularer, og den kommercielle dækningsmangel i TEST-004. Ingen aktivering af udfasede direkte scoregrænser eller ny prispolitik.
 
-**Pausepunkt efter TEST-006:** [Interaktiv S2-test](TEST-006-RESULT.md) afsluttet. S2-arbejdet er parkeret efter Jans ønske (ikke produktionsgodkendt); næste arbejdsemne ved senere anmodning er genbrug af de eksisterende V1-kunde- og medarbejderrejser, se [DOC-17](../17-user-journey.md), [UX-001](../ux/UX-001-user-journey-overview.md) og [Module 4](../../frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md). Ingen nye regler eller automatiseringer.
+**Opdatering, 30. december 2026:** Jan har godkendt to ændringer: (1) dynamiske vejledende svarmuligheder i chatten med fri tekst/ved ikke, (2) AI fortsætter med relevant afklaring frem for at overdrage til medarbejder alene på grund af manglende oplysninger. S2 skal hurtigst muligt give en ansvarlig foreløbig relevansvurdering ud fra de fem hovedområder; ingen fast kvote, ingen unødige detaljer inden næste fase. V1-scoring, obligatorisk human review og efterfølgende gates er uændrede. Se [S2-screening v1.1](S2-SCREENING.md).
+
+**Arbejdspunkt efter TEST-006:** [Interaktiv S2-test](TEST-006-RESULT.md) bevaret som historisk resultat; nye dialogændringer er endnu ikke gentestet. S2 justeres løbende i senere afprøvning af kunderejsen. Genbrug de eksisterende V1-kunde- og medarbejderrejser, se [DOC-17](../17-user-journey.md), [UX-001](../ux/UX-001-user-journey-overview.md) og [Module 4](../../frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md). Ingen nye agentkørsler, automatiseringer eller produktionsgodkendelse.
 
 ## 1. Grundbeslutninger og designprincipper
 
@@ -46,7 +48,7 @@ EH skal skabe værdi ud over den gratis direkte ansøgningsmulighed hos Patiente
 | Fase | Kunde / indgang | AI og automatisering (mål) | Menneskelig kontrol / afslutningsbetingelse |
 |---|---|---|---|
 | 1 — Kundeanskaffelse | Finder EH, ser relevant information og starter sikker kontakt; telefon/anden tilgængelig alternativ kanal | Registrér henvendelse; godkendt fagligt indhold og anonym/ikke-følsom kanalstatistik | Godkend offentligt indhold og markedsføring; tydelig identitet og indgang |
-| 2 — Screening | Ny sag, eksisterende sag eller tidligere afgørelse; fortæller historien én gang | [S2-screening](S2-SCREENING.md): fem hovedområder, tværgående felter ved relevans, Smart Skip; strukturér fakta med kilde og status; V1-score og ansvarlig routing; ingen fast kvote på fem spørgsmål | Afklar informationspligt og behandlingsgrundlag før helbredsoplysninger; gennemgå usikkerhed; ingen løfter eller automatisk afvisning |
+| 2 — Screening | Ny sag, eksisterende sag eller tidligere afgørelse; fortæller historien én gang | [S2-screening](S2-SCREENING.md): fem hovedområder, tværgående felter ved relevans, Smart Skip; guidede svarvalg og fritekst; strukturér fakta med kilde og status; V1-score og ansvarlig routing; hurtig foreløbig relevansafklaring, uden fast kvote eller unødige detaljer | Afklar informationspligt og behandlingsgrundlag før helbredsoplysninger; gennemgå usikkerhed; ingen løfter eller automatisk afvisning |
 | 3 — Samarbejdsbeslutning | Kunden modtager tilbud, spørgsmål, besked om faglig gennemgang eller alternativer | Forbered sag og forslag; opret arbejdskø samt udkast til svar | Ansvarlig medarbejder godkender tilbud/afslag, vilkår og eventuel henvisning; ingen endelig retlig konklusion fra AI |
 | 4 — Onboarding | Accepterer samarbejdsaftale; verificerer identitet efter behov; giver relevant fuldmagt | Eksisterende signeringsløsning, standard-beskeder, opgaver og sagsoprettelse | Kontroller aftale, legitim adgang, fuldmagtens omfang og status; EH's aftale adskilt fra Patienterstatningens fuldmagt og databehandlingsgrundlag |
 | 5 — Dokumenter & forberedelse | Leverer kun nødvendigt materiale sikkert | Registrér og kategorisér dokumenter; kildebaseret udtræk; tidslinje; konflikter; dokument- og opgavemangler; forslag til ansøgning | Kontrollér dokumentkilder og kritiske fakta; undgå dobbelt indhentning; Patienterstatningen indhenter selv relevant journalmateriale efter ansøgning |
