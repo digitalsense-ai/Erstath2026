@@ -1,6 +1,6 @@
 # EH V2 — Kunderejsen fra V1 som chat-first arbejdsgrundlag
 
-Version 0.1 · 30. december 2026 · Arbejdsudkast, ikke godkendte nye produktrammer.
+Version 0.2 · 30. december 2026 · S2-kundens valg godkendt af Jan. V1-genbrug og systemmapping er arbejdsgrundlag; ingen ny produktionsgodkendelse.
 
 ## Udgangspunkt
 
@@ -14,7 +14,7 @@ Bevar formål, kundens sagsforløb, data, regler, matrix, beslutninger, alle nø
 |---|---|---|
 | 1. Første besøg | Enkel offentlig indgang: hvad EH hjælper med, pris/vilkår når afklaret, privatliv, AI og privat afsender, gratis direkte myndighedsalternativ; tydelig start på sikker dialog. Ingen kontaktfelter, CPR, MitID eller dokumenter i første skærmbillede. | Kunden vælger at starte; godkendt databehandling og sikker kanal inden helbredsoplysninger. |
 | 2. Guidet samtale | Fri beskrivelse, menneskelig refleksion og væsentlige bekræftelser/korrektioner, dynamiske svarvalg med frit svar. AI udleder fem S2-områder og spørger kun om beslutningsrelevante huller. | AI afklarer, kunden svarer/retter. Ingen automatisk medarbejderoverdragelse ved manglende felt alene. |
-| 3. Foreløbig screening | Giv tidligt et forsigtigt relevanssignal, ikke retlig afgørelse eller løfte. V1-score, policy og matrix internt. AI spørger videre hvis svaret har værdi, ellers næste fase/korrekt review/neutral vejledning. | AI foreslår; obligatoriske faglige review- og route-gates bevares. Medarbejder godkender faktisk accept eller afslag. |
+| 3. Foreløbig screening | Giv tidligt et forsigtigt relevanssignal, ikke retlig afgørelse eller løfte. V1-score, policy og matrix internt. AI spørger videre hvis svaret har værdi, ellers næste fase/korrekt review/neutral vejledning. Ved ansvarlig positiv route: valg om EH-hjælp, selv at gå videre eller tænke over det. | AI foreslår; obligatoriske faglige review- og route-gates bevares. Medarbejder godkender faktisk accept eller afslag. |
 | 4. Opret sagen | Fortsæt samme dialog med bekræftet resumé, nødvendige kontaktoplysninger, evt. senere dokumenter og case readiness. Sagssystem opretter kladde/triage-pakke med entydigt ID efter relevante adgangs- og behandlingskrav. | Kunde bekræfter; medarbejdergodkendelse hvor krævet; oprettet kladde er ikke automatisk accepteret klient. |
 | 5. Samarbejdet begynder | Forklar vilkår, pris, samarbejde, identitetsvalidering, behandlingsgrundlag og specifik fuldmagt. Brug eksisterende sikre signerings-/identitetsfunktioner. | Kunde accepterer/signérer eksplicit; EH verificerer mandat, identitet, aftale og fuldmagt før afhængige handlinger. |
 | 6. Min sag | Chat er primær indgang til godkendt status, opgaver, beskeder og dokumenter. Vis altid hvem har bolden, næste handling, hvad kunden skal gøre; behold oversigt og dokumentadgang i eksisterende platform. | Kunden kun ved nødvendig opgave; ellers EH. Medarbejder gennemgår forslag og kritiske fakta. |
@@ -27,14 +27,47 @@ Trinene er V1's oplevelsesrækkefølge, ikke automatisk eksekverbare gates. Gate
 
 ## Start næste walkthrough: trin 1–3
 
-Formål: Kunden får et tidligt, brugbart svar på "Er der noget at undersøge?" uden først at skulle gennem et interview om hele sagen. Start fri tekst, udled S2-områder fra [S2 v1.1](S2-SCREENING.md), stil kun spørgsmålet med størst aktuel beslutningsværdi. Brug relevante klikvalg hvis de er nemmere end tekst. Eksempel på valg ved manglende tidligere sagsstatus: "Nej, aldrig søgt", "Ja, afventer svar", "Ja, har fået afgørelse", "Ved ikke / skriv selv". Dette er et eksempel, ikke en ny obligatorisk rækkefølge. Dokumenttype, præcise arbejdsmængder og økonomi kan vente til uddybning, medmindre oplysningerne konkret ændrer første forsvarlige route. Ukendt kommerciel værdi er ikke lav værdi. Stop efter et foreløbigt relevanssignal, når afklaring er tilstrækkelig; fortsæt kun for nødvendige signaler. Ved obligatorisk review behold reviewflag og blokér afhængige beslutninger. Kunden skal ikke møde en ny formular eller blive bedt om at genfortælle sin historie i trin 4.
+Formål: Kunden får et tidligt, brugbart svar på "Er der noget at undersøge?" uden først at skulle gennem et interview om hele sagen. Start fri tekst, udled S2-områder fra [S2 v1.2](S2-SCREENING.md), stil kun spørgsmålet med størst aktuel beslutningsværdi. Brug relevante klikvalg hvis de er nemmere end tekst. Eksempel på valg ved manglende tidligere sagsstatus: "Nej, aldrig søgt", "Ja, afventer svar", "Ja, har fået afgørelse", "Ved ikke / skriv selv". Dette er et eksempel, ikke en ny obligatorisk rækkefølge. Dokumenttype, præcise arbejdsmængder og økonomi kan vente til uddybning, medmindre oplysningerne konkret ændrer første forsvarlige route. Ukendt kommerciel værdi er ikke lav værdi. Stop efter et foreløbigt relevanssignal, når afklaring er tilstrækkelig; fortsæt kun for nødvendige signaler. Ved obligatorisk review behold reviewflag og blokér afhængige beslutninger. Kunden skal ikke møde en ny formular eller blive bedt om at genfortælle sin historie i trin 4.
 
 V1's brugeracceptkriterier bevares: ingen død ende, hvem har bolden, én tydelig næste handling, myndighedssprog forklaret, ingen genfortælling. V2 tilføjer mål for samlet antal kundeturns, tid til første relevanssignal, beslutningskvalitet, unødige/gentagne spørgsmål, egnede svarvalg og korrekt gate/review. Ingen nyt facit, KPI-tærskel eller gennemført test påstås.
 
+## Beslutningspunkt efter S2 (godkendt)
+
+S2 afsluttes med en hurtig foreløbig vurdering og, ved ansvarlig positiv route, kundens valg om at gå videre med EH, selv at gå videre eller tænke over det. Ved relevant sag uden EH-fit: respektfuld vejledning efter godkendt policy, ikke retligt afslag. Ved uafklaret sag: målrettet AI-afklaring eller krævet faglig review. I V2 kommer den frivillige interessetilkendegivelse **inden** yderligere sagsoprettelse. V1's senere bekræftelse af selve samarbejdet forbliver adskilt; se [S2 v1.2](S2-SCREENING.md). Ingen kontaktoplysninger eller dokumenter blot for at give kunden alternativet. Eksisterende V1-regler, score, matrix og gatekrav bevares.
+
+## Trin 4–5: genbrug den færdigdesignede V1-oplevelse
+
+Jan har gennemgået V1's designflow i Vercel og ønsker ikke flere nye funktioner eller visualiseringer som udgangspunkt. Genbrug de eksisterende processer og designet som acceptgrundlag; drop målet om eget sagsbehandlingssystem, egen dokumentportal og egen workflowmotor. Undersøg, om standardfunktioner/integrationer kan opfylde V1-kravene; byg kun et specifikt hul, hvis en senere særskilt beslutning dokumenterer behov. Dette er en funktionel mapping, ikke ny UX eller leverandørvalg.
+
+Kilder: [Module 4 blueprint](../../frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md), [Module 4 klikprototype](../../public/frontend-experience/module4-case-creation-prototype.html), [trin 4 klar til samarbejde](../../public/frontend-experience/module4-case-creation-flow.html), [Sprint 1 brugeraccepttest, trin 4–5](../../public/frontend-experience/sprint1-user-acceptance-test.html), [sagens livscyklus](../../public/frontend-experience/customer-case-lifecycle.html), [CRM & Workflow v2.0](../05-crm-workflow.md). Module 5-prototypefilen på GitHub kunne kun læses som et ufuldstændigt HTML-dokument i denne gennemgang; brug derfor ovenstående faktiske V1-kilder, [DEC-009](../../decisions/DEC-009-identity-gate.md), [DEC-010](../../decisions/DEC-010-consent-gate.md), [DEC-011](../../decisions/DEC-011-document-readiness.md), [POL-004](../../policies/POL-004-identity-and-consent-policy.md) og [POL-006](../../policies/POL-006-document-collection-policy.md) som grundlag. Det beviser ikke, at Vercel-designet er mangelfuldt. Ingen ny Vercel-gennemgang eller ændring.
+
+| Eksisterende V1-funktion | Hvordan den løses som V2-standardflow (arbejdsgrundlag) |
+|---|---|
+| M4.0–1: overgang og bekræft opsummering | Chat fortsætter fra S2-valget. Genbruger screeningen og beder kun om bekræftelse af væsentlige, ikke allerede bekræftede fakta; ret uden genstart. Valg og relevante rettelser gemmes med kilde. |
+| M4.2–3: kontakt/identitet | Chat guider til minimum nødvendige V1-kontaktfelter (navn, e-mail, telefon), genbrug kendte oplysninger. CPR/adresse/fødselsdato kun hvis nødvendigt under godkendt policy; følsomme identifikatorer i godkendt standardformular/identitetsløsning, ikke fri chat. MitID kun ved konkret gate, ikke ved screening. |
+| M4.4: tilladelser/vilkår | Chat forklarer; formelt databehandlingsgrundlag afklares før enhver patientdatabehandling, og relevante yderligere tilladelser og versionsstyrede vilkår registreres eksplicit. Ingen præ-afkrydsning eller bundling. S2-valg er ikke accept. |
+| M4.5: repræsentation | Fuldmagt ved konkret behov, relevant rækkevidde og partsstatus kontrolleres; brug godkendt eksisterende signering/officielt fuldmagtsflow. Blokér handling på kundens vegne, før mandatet er verificeret. |
+| M4.6–7: dokumenttjek, upload/AI-læsning | Spørg kun om relevante dokumenter. Brug eksisterende sikre dokumentmodtagelse/opbevaring med godkendt behandling; AI udtrækker foreslåede fakta/tidslinje med kilde. Manglende dokumenter kan normalt vente; følg readiness/collection/analysis-gates. Ingen patientdata i GitHub eller nuværende ChatGPT. |
+| M4.8–10: klar sag og medarbejderhandover | AI samler eksisterende S2-resultat, bekræftet historie, fakta/mangler, tilgængelige dokumenter, godkendelsesstatus og næste handling. Eksisterende sagssystem holder entydigt sags-ID og sagsstatus, arbejdskø, dokumentlinks, ansvar, review og revisionsspor. Kunde bekræfter anmodning. Klargjort/åbnet kladde er ikke automatisk accepteret klient. |
+| Trin 5: samarbejdet begynder | Bevar V1-flowet, hvor EH ikke overtager før nødvendig samarbejdsaftale, tilladelser og identitetsbekræftelse. Forklar faktisk pris/vilkår når godkendt; kunden accepterer eksplicit. Medarbejder godkender faktisk accept og kontrollerer gates/mandat. Ingen antaget honorarmodel eller MitID-rækkefølge ud over V1-policy. |
+| Overgang til trin 6: Min sag | Efter relevant bekræftet status: kunden kan genoptage dialogen, se egne godkendte oplysninger og dokumenter i eksisterende sikker løsning. Fortæl hvem har bolden, næste handling, hvad kunden skal gøre. |
+
+M4-blueprintet inkluderer funktioner, ikke nødvendigvis skærmrækkefølge. V1's prototype til trin 4 viser klargjort sag før formelt samarbejde, og M4-blueprintet inkluderer også tilladelser/fuldmagt når relevante. Bevar afhængighederne, ikke en kunstig dobbeltindsamling eller to underskrifter for samme handling. Først når de relevante gates er opfyldt, aftalen er indgået og faktisk EH-accept er godkendt, er klient-/repræsentationsstatus bekræftet; endeligt juridisk aftaletidspunkt, pris og obligatoriske MitID-/fuldmagtskrav skal afklares før drift. Eventuelle krav om tidligere review må ikke omgås.
+
+### Hvad skal sættes sammen (ikke ny systemarkitektur)
+
+- ChatGPT som ønsket kundedialog og medarbejderassistent; indhenter/strukturerer, forklarer, genbruger V1-viden og foreslår næste handling.
+- Et eksisterende sagsbehandlingssystem som autoritativt register, med kontakt, sagsnummer, status, opgaver, scores som interne signaler, data med kilde, dokumentreferencer, review og godkendelser. Brug indbyggede standardworkflows først.
+- Sikker dokumentopbevaring/ind- og udlevering, helst i samme system. Ingen dobbelt opbevaring unødigt.
+- Eksisterende identitets- og underskrifts-/fuldmagtsfunktioner og officielle myndighedskanaler; ingen automatisk myndighedsafsendelse uden verificeret kanal og menneskelig godkendelse.
+- Kun den minimale nødvendige forbindelse mellem disse. Foreslået mapping er ikke bevis for, at valgte produkter allerede kan integreres. Verificér EØS+Schweiz for hele patientdatakæden, adgang, samtykke, logs, retention og leverandørgodkendelser før rigtig drift. Brug fiktive data indtil da.
+
+Næste arbejdsopgave: kortlæg de eksisterende V1 trin 6–10 og medarbejderrejsen til de samme systemfunktioner. Når hele funktionsmappingen er færdig, vælg og verificér de få standardløsninger (ikke ny designrunde). Afprøv derefter flowet med fiktive cases; ingen nye tests kørt denne gang.
+
 ## Videre arbejdsrækkefølge
 
-1. Gennemgå kundetrin 1–3 (indgang, dialog, foreløbig vurdering) og tilpas forløb/ordvalg; test senere med syntetiske, uafhængigt bedømte cases.
-2. Trin 4–5: genbrug Module 4 og samarbejdsflow; fastlæg minimumsoplysninger og hvilke handlinger som er formelle gates.
+1. Kundetrin 1–3: kundens valg godkendt; test senere med syntetiske, uafhængigt bedømte cases.
+2. Trin 4–5: V1 Module 4 og samarbejdsflow funktionelt kortlagt ovenfor; behold designet, afklar kun åbne gates og konkrete systemintegrationer.
 3. Trin 6–10: genbrug Min sag, kundens opgaver, dokumenter, indsendt/ventestatus, afgørelse og afslutning.
 4. Genbrug medarbejderrejsens ti trin fra samme Sprint 1-UAT: arbejdskø, sagsdetalje, sagsmotor, tidslinje, næste handling, afventer kunde, klar til indsendelse, opfølgning, afgørelse, afslutning. Kortlæg det til medarbejderchat + eksisterende sags-/dokumentfunktioner efter kunderejsen. Ingen ny softwareudvikling eller agentaktivering.
 
