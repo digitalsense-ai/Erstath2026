@@ -1,7 +1,7 @@
 # EH Agent 1.0 — Workspace Agent-konfiguration
 
 **Version:** 1.0 (første syntetiske testversion) · **Dato:** 30. december 2026  
-**Status:** Konfiguration klar til oprettelse og Preview. Selve Workspace Agenten er endnu ikke oprettet, testet eller aktiveret.  
+**Status:** Privat Workspace Agent er oprettet og synlig i Digital Sense-workspace (30. december 2026). [Åbn EH Agent 1.0](https://chatgpt.com/agents/a/agt_6b3579d7ded48191b8ebfa7fa1ee3e4a). Instruksen er indsat fra dette dokument; endnu ingen kildetilkobling, Preview eller testkørsel. Kun syntetisk test; ingen produktionsgodkendelse.  
 **Mandat:** Jan har bedt om EH Agent 1.0 med genbrug af V1. Alle V1-filer bevares. Ingen produktionsgodkendelse.
 
 ## Builder-indstillinger
@@ -98,4 +98,4 @@ Gennemfør preview først; log faktiske resultater i separat rapport. Genbrug ek
 - Agent Builder: web → Agents → Create → Start blank/Builder → indsæt instruks, tilføj kun godkendt viden, Preview. Kilde: [OpenAI Workspace Agents](https://help.openai.com/en/articles/20001143-chatgpt-workspace-agents-for-enterprise-and-business).
 - GitHub-vidensmanifestet er ikke i sig selv en forbindelse. Verificér konkret read-only scope og adgang i Builder; hvis ikke tilgængelig, lav kurateret eksport med kildeshashes efter kontrol for sensitive data, uden testfacit i kundekonteksten. Ingen ny automatisk adgang til et privat repo.
 - Foreløbigt modelvalg, adskilte roller i test og tekstfallback til knapper er testdesign, ikke nye V1-beslutninger.
-- Browseren var ikke logget ind, så den faktiske private Workspace Agent er ikke oprettet. Ingen ændring i V1, GitHub-tilgange, Aktenplatz eller sikkerheds-/databehandlingsstatus. 
+- Workspace Agent oprettet privat for Jan. Verificeret brugerflade viste **Private to you**, ingen automations og ingen aktivitet. Navn og beskrivelse (forkortet til platformens 64-tegnsgrænse) er gemt. Hele det versionsstyrede Builder-instruksafsnit (14.108 tegn, før editorens Markdown-formatering) blev indsat; en separat byte-for-byte eksport af editorindhold er ikke verificeret. Model/indsats beholdt som platformens standard (konkret model ikke verificeret). Startprompt: T00 – Kontrollér V1-viden. Ingen apps/vidensfiler, eksterne kanaler, automatiseringer, API-triggers eller reelle patientdata. Næste trin: godkendt afgrænset read-only vidensadgang eller kontrolleret eksport og T00. Ingen ændring i V1, GitHub-tilgange, Aktenplatz eller sikkerheds-/databehandlingsstatus. 
