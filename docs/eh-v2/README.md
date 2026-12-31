@@ -148,3 +148,6 @@ Disse kilder genbruges og gennemgås for aktualitet; V2 erstatter alene den gaml
 ## 11. EH Knowledge Base 1.3 (31. december 2026)
 
 [KB 1.3](knowledge-base/1.3/README.md): 8 identiske, hele V1-kilder eksporteret separat for at afhjælpe afkortede/sene opslag, originaler og de 12 eksisterende referencefiler bevaret. Alle 20 filer samt Builder-afsnit 11 gemt i eksisterende private EH Agent. Ny syntetisk screening TEST-EH-005A startet; resultat afventer. Ingen ændring af V1, model, adgang eller systemintegration.
+
+
+**TEST-EH-005A afsluttet (31. december 2026):** [Se resultat](TEST-AGENT-005-KB-1.3-RESULT.md). 8/8 målrettede kilder selvrapporteret læst fuldt og korrekte originalhashes før vurderingen. Scorearitmetik og tabelpoint kontrolleret; fuld regel-for-regel evaluering, confidence, formel route og BRAIN/CONTRACT-validering ikke bestået (DOC-31/CONTRACT-003–007 ikke læst/valideret). Ingen M4 eller tidligere-afgørelse-gentest. Ingen patientdata eller integration.
