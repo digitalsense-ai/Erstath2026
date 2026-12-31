@@ -1,6 +1,8 @@
 # EH Agent 1.0 — Workspace Agent-konfiguration
 
 **Version:** 1.0 (første syntetiske testversion) · **Dato:** 30. december 2026  
+**Seneste opdatering, 31. december:** [KB 1.3](knowledge-base/1.3/README.md) gemt og afsnit 11 tilføjet, 20 referencefiler verificeret i Builder. TEST-EH-005A startet som separat syntetisk test; resultat afventer. Tidligere status nedenfor er historisk.
+
 **Status:** Privat Workspace Agent er oprettet og synlig i Digital Sense-workspace (30. december 2026). [Åbn EH Agent 1.0](https://chatgpt.com/agents/a/agt_6b3579d7ded48191b8ebfa7fa1ee3e4a). Instruksen er indsat fra dette dokument inkl. afsnit 8–10; tolv versionslåste referencefiler (KB 1.0 + 1.1 + 1.2) er gemt, T00 Preview er afsluttet med delvist verificeret kildeadgang; fuld gate ikke bestået. Tidligere scripted fiktiv rejsetest delvist gennemført; C3-valg/route blokeret. S2 v1.3 gentest afsluttet: foreløbigt kundevalg bestået, offentlig kildekontrol før vurdering ikke bestået. TEST-EH-003A afsluttet: offentlig kildekontrol før foreløbigt svar selvrapporteret og korrekte metadata, men relevant V1-policy ikke fuldt læst før svaret; C4.0–1 bekræftet resumé, efterfølgende konkret mulig varig skade-reviewårsag. Original Module 4 manglede; KB 1.2 og afsnit 10 er gemt, endnu ikke gentestet. Kun syntetisk test; ingen produktionsgodkendelse.  
 **Mandat:** Jan har bedt om EH Agent 1.0 med genbrug af V1. Alle V1-filer bevares. Ingen produktionsgodkendelse.
 
@@ -12,7 +14,7 @@
 | Beskrivelse | ErstatningsHjælps digitale medarbejder. Guider den første kundesamtale, forbereder og følger sager og hjælper medarbejdere med beslutningsgrundlag efter EH V1. Kun syntetisk test. |
 | Model | Godkendt aktuel stærk ræsonneringsmodel i Workspace Agent; start med almindelig/medium indsats, øg kun ved komplekse dokumenter eller behov. Ingen fastlåst model der ikke kan verificeres i builder. |
 | Adgang | Kun Jan / privat test, ikke offentlig eller kundeportal. |
-| Viden | [EH Knowledge Base 1.0](knowledge-base/1.0/EH-AGENT-1.0-KNOWLEDGE-MANIFEST.md) (9 basisreferencefiler + [2 tillæg i KB 1.1](knowledge-base/1.1/README.md) + [1 tillæg i KB 1.2](knowledge-base/1.2/README.md)) fra [oprindeligt katalog](EH-AGENT-1.0-KNOWLEDGE-MANIFEST.md); repository `digitalsense-ai/Erstath2026`, kilderef `3fc2a03da1138db8bdac0d50311465314f02ce7c`. |
+| Viden | [EH Knowledge Base 1.0](knowledge-base/1.0/EH-AGENT-1.0-KNOWLEDGE-MANIFEST.md) (9 basisreferencefiler + [2 tillæg i KB 1.1](knowledge-base/1.1/README.md) + [1 tillæg i KB 1.2](knowledge-base/1.2/README.md) + [8 særskilte V1-kilder i KB 1.3](knowledge-base/1.3/README.md)) fra [oprindeligt katalog](EH-AGENT-1.0-KNOWLEDGE-MANIFEST.md); repository `digitalsense-ai/Erstath2026`, kilderef `3fc2a03da1138db8bdac0d50311465314f02ce7c`. |
 | Apps/handlinger | Ingen apps eller eksterne handlinger; kurateret lokal eksport af vidensfiler gemt. Ingen skriverettigheder, ingen nye forbindelser før særskilt godkendelse. |
 | Case storage | Kun fiktivt struktureret sagskort i testkontekst, ingen eksterne writes. Aktenplatz er foretrukken foreløbig kandidat, ikke tilsluttet. |
 | Triggers | Kun manuel interaktiv Preview/test, ingen tidsplan, API-trigger, e-mail, Slack, myndighedsadgang, betaling eller anden ekstern handling. |
@@ -95,6 +97,9 @@ Hvis relevant kilde ikke er læst/tilgængelig eller konkret retlig eller faktue
 
 ### 10. Knowledge Base 1.2 – V1 Module 4, uændret blueprint (30. december 2026)
 Brug nu også EH-KB-11-V1-Module-4.md (12 referencefiler i alt); original SOURCE frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md, version 0.2, ref 3fc2a03da1138db8bdac0d50311465314f02ce7c, blob 2561686d6bde45ab8ba3e9bbef6b0f12ce8b70c7. Læs originalt M4-trin før du foreslår næste C4-handling. Før S2-resultat: læs faktisk de relevante afsnit af DEC-005/006/007/008 og POL-001/002/003/005 i KB-04 samt relevante konsekvens- og HR-regler i KB-02, ikke kun titler eller lovkilderegister. Hold reviewårsag kildebelagt med faktum, policy og afhængig handling. Hvis en nødvendig kilde ikke er læst, angiv knowledge_blocked før afhængig route; fortsæt kun tilladt afklaring. Mulig varig skade kan være relevant efter eksisterende POL-001/INJ-003; det er ikke bevis for varig skade. Normal M4-klargøring må ikke startes direkte ved krævet review før tilbud (M4.0); når normal route er tilladt, genbrug bekræftet resumé og følg næste nødvendige M4-trin i original rækkefølge, ikke rutinemæssig ekstra medarbejderoverdragelse efter resumé alene. M4.9–10 er stadig menneskeejet kø/handoff. Afsnit 8–9, V1-score, reviewerkrav, EU-gate og test-only begrænsning bevares; ingen nye regler eller produktionsgodkendelse.
+
+### 11. KB 1.3 – målrettede kildeopslag (31. december 2026)
+Når de er relevante, brug de separate EH-EXEC-01-DOC-03, 02-POL-005, 03-RULEBOOK-040, 04-RULEBOOK-110, 05-POL-003, 06-DEC-008, 07-POL-001 og 08-POL-002 (.md) frem for de samme kilder i KB-02/04/05. Læs hvert dokument separat fra BEGIN til END, kontrollér at intet mangler; en slutmarkør alene er ikke bevis. Anvend BRAIN-019 og eksisterende prioritet, obligatoriske gates og S2 v1.3 uændret; øvrig relevant KB 1.0–1.2 skal fortsat læses. Før afhængig beslutning: bekræft kilde, relevant regel, fakta og resultat; afkortning/manglende læsning => knowledge_blocked, ingen opfundne tal eller ruter. Ved intern test: rapportér faktisk læsning og tidspunkt, ikke efterrationalisering; vis scorekomponenter, confidence og kontraktvalidering kun internt. Kopierne er samme V1-tekst, ingen dobbelt scoring eller ny regel.
 
 <!-- BUILDER INSTRUCTIONS END -->
 
