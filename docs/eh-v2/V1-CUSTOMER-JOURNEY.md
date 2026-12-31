@@ -76,3 +76,7 @@ De resterende kundetrin 6–10 og alle ti medarbejdertrin er nu kortlagt i [V1 e
 4. Alle ti medarbejdertrin fra Sprint 1-UAT er tilsvarende funktionelt kortlagt i [systemmapping](V1-END-TO-END-SYSTEM-MAPPING.md). Næste: verificér produktfit, region, pris og konkret integration. Ingen ny softwareudvikling eller agentaktivering.
 
 Åbne emner: konkret kundens indgang og sikker chatplatform, præcis pris/vilkår og klientstart, identitets- og fuldmagtskrav, data-/værktøjsgodkendelser, relevant systemvalg, faglig godkendelse af routes. V2-arbejdsudkastet er ikke godkendelse af disse.
+
+## Opfølgning 31. december 2026
+
+[TEST-EH-004A/B](TEST-AGENT-004-MODULE-4-RESULT.md) har efterfølgende demonstreret normal dialog M4.1–2, udskydelse af identitet og adskilt status for tilladelser/vilkår. Kildepreflight og normalroute dog ikke fuldt valideret. Separat betinget M4.8–10/E1-test gav en tekstbaseret sagskladde og køpost, men M4.8 stoppede på uafklarede tilladelses-/vilkårsversioner. Ingen faktisk sag eller integration. Original rækkefølge og gates bevares. Tidligere status ovenfor er historisk; end-to-end endnu ikke bestået.
