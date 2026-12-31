@@ -40,3 +40,6 @@ Status 31. december: otte eksportfiler læst tilbage fra GitHub, nøjagtigt matc
 - EH-EXEC-06-DEC-008.md: `45bba5cd8305fec095b133a12108f16361d82e6a`
 - EH-EXEC-07-POL-001.md: `4e0c0ed14582a975c3544e2c59aea6df3bbbabd4`
 - EH-EXEC-08-POL-002.md: `0f487a41017c9d57120a49a5150d51ceda741871`
+
+
+**TEST-EH-005A afsluttet (31. december 2026):** [Se resultat](../../TEST-AGENT-005-KB-1.3-RESULT.md). 8/8 målrettede kilder selvrapporteret læst fuldt og korrekte originalhashes før vurderingen. Scorearitmetik og tabelpoint kontrolleret; fuld regel-for-regel evaluering, confidence, formel route og BRAIN/CONTRACT-validering ikke bestået (DOC-31/CONTRACT-003–007 ikke læst/valideret). Ingen M4 eller tidligere-afgørelse-gentest. Ingen patientdata eller integration.
