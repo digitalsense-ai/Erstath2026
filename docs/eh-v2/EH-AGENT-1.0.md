@@ -137,3 +137,6 @@ Gennemfør preview først; log faktiske resultater i separat rapport. Genbrug ek
 ### 31. december 2026 – TEST-EH-004A/B
 
 Se [fuldt testresultat](TEST-AGENT-004-MODULE-4-RESULT.md). KB 1.2 og Builder-afsnit 9–10 er uændrede. Normal kundedialog nåede M4.2, og KB-11 blev rapporteret læst før M4.2. Fuldt S2-kildepreflight blev ikke valideret: flere lange opslag afkortet, DOC-03 først læst efter dialog. Særskilt betinget downstream-fixture gav tekstkladde og E1-køforslag, men M4.8–10 ikke fuldt valideret pga. uafklarede tekstversioner. Ingen faktisk sag, kunde, medarbejdertildeling eller apps. Næste undersøgelse: fokuseret trinvis kildepakke med uændret V1, reproducérbare scores/decision-kontrakt og målrettet gentest.
+
+
+**TEST-EH-005A afsluttet (31. december 2026):** [Se resultat](TEST-AGENT-005-KB-1.3-RESULT.md). 8/8 målrettede kilder selvrapporteret læst fuldt og korrekte originalhashes før vurderingen. Scorearitmetik og tabelpoint kontrolleret; fuld regel-for-regel evaluering, confidence, formel route og BRAIN/CONTRACT-validering ikke bestået (DOC-31/CONTRACT-003–007 ikke læst/valideret). Ingen M4 eller tidligere-afgørelse-gentest. Ingen patientdata eller integration.
