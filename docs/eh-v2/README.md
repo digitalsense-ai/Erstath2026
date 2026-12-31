@@ -144,3 +144,7 @@ Disse kilder genbruges og gennemgås for aktualitet; V2 erstatter alene den gaml
 ## 10. Agenttest 31. december 2026
 
 [TEST-EH-004A/B: Module 4](TEST-AGENT-004-MODULE-4-RESULT.md): normal kundedialog nåede bekræftet historie og kontakt uden ekstra rutine-review; identitet blev udskudt og aftale uafklaret. Kildepreflight før S2/route var ikke fuldt bestået (afkortede opslag). Separat betinget downstream-simulation gav sagskladde og E1-køforslag, men stoppede før oprettelse på manglende tilladelses-/vilkårsversioner. Næste: kompakt versionslåst trinvis V1-eksekveringspakke og ny målrettet test; ingen ændring af regler eller systemvalg.
+
+## 11. EH Knowledge Base 1.3 (31. december 2026)
+
+[KB 1.3](knowledge-base/1.3/README.md): 8 identiske, hele V1-kilder eksporteret separat for at afhjælpe afkortede/sene opslag, originaler og de 12 eksisterende referencefiler bevaret. Alle 20 filer samt Builder-afsnit 11 gemt i eksisterende private EH Agent. Ny syntetisk screening TEST-EH-005A startet; resultat afventer. Ingen ændring af V1, model, adgang eller systemintegration.
