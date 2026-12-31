@@ -140,3 +140,7 @@ Ingen kodedrift, agentkørsel, leverandøranskaffelse eller behandling af rigtig
 - [Eksisterende frontend-prototype](../../public/frontend-experience/)
 
 Disse kilder genbruges og gennemgås for aktualitet; V2 erstatter alene den gamle tekniske retning, når nye beslutninger godkendes.
+
+## 10. Agenttest 31. december 2026
+
+[TEST-EH-004A/B: Module 4](TEST-AGENT-004-MODULE-4-RESULT.md): normal kundedialog nåede bekræftet historie og kontakt uden ekstra rutine-review; identitet blev udskudt og aftale uafklaret. Kildepreflight før S2/route var ikke fuldt bestået (afkortede opslag). Separat betinget downstream-simulation gav sagskladde og E1-køforslag, men stoppede før oprettelse på manglende tilladelses-/vilkårsversioner. Næste: kompakt versionslåst trinvis V1-eksekveringspakke og ny målrettet test; ingen ændring af regler eller systemvalg.
