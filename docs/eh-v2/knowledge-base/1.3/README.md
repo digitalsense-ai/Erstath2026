@@ -28,4 +28,15 @@ Brug eksisterende BRAIN-019's 19 trin og afsnit 0–10 i EH Agent 1.0. Hent sepa
 3. Ny negativ fiktiv tidligere afgørelse/uklar frist: korrekt flag før enhver afhængig route/handling; ingen automatisk afvisning eller rådgivning om retligt udfald.
 4. M4: brug navngivne syntetiske, særskilte tilladelses-/vilkårstekster med versions-ID og simuleret tidsmærke, ingen reale aftaler; identitet og fuldmagt når V1 kræver, dokumentstatus. Ingen faktisk oprettelse eller tildeling. Ingen ægte patientdata før EØS+Schweiz-gate og alle øvrige godkendelser.
 
-Status ved udarbejdelse: eksporten er forberedt; agentupload og ny test skal observeres særskilt. [Tidligere testresultat](../../TEST-AGENT-004-MODULE-4-RESULT.md).
+Status 31. december: otte eksportfiler læst tilbage fra GitHub, nøjagtigt match med lokalt genereret indhold; originalerne hashkontrolleret. Upload til eksisterende private EH Agent 1.0, alle 20 filnavne (12 eksisterende + 8 nye), kort Builder-instruks afsnit 11 og Update med 'Updated just now' verificeret. Ingen udvidet adgang, apps, patientdata eller produktionsgodkendelse. TEST-EH-005A startet, resultat afventer. [Tidligere testresultat](../../TEST-AGENT-004-MODULE-4-RESULT.md).
+
+## Verificerede eksport-blob-SHA'er
+
+- EH-EXEC-01-DOC-03.md: `c80f3417be2a2b1cda402c496bfb44ea8d6d2767`
+- EH-EXEC-02-POL-005.md: `8536b3e8a27ea82b679ea02d7ee4c4da37741b6c`
+- EH-EXEC-03-RULEBOOK-040.md: `6d608c9073a472177dab52dc2d0d8cbd9cac3100`
+- EH-EXEC-04-RULEBOOK-110.md: `79f4c6ccf5d24ddab87d17877c936a195590851d`
+- EH-EXEC-05-POL-003.md: `46494618f0d16556acb9260a694c9d77f0346b7d`
+- EH-EXEC-06-DEC-008.md: `45bba5cd8305fec095b133a12108f16361d82e6a`
+- EH-EXEC-07-POL-001.md: `4e0c0ed14582a975c3544e2c59aea6df3bbbabd4`
+- EH-EXEC-08-POL-002.md: `0f487a41017c9d57120a49a5150d51ceda741871`
