@@ -1,0 +1,1726 @@
+{
+  "description": "TEST-EH-007, entirely constructed documentation fixtures; no Workspace Agent run, no live case, no system write. Test checks selected documented shape and semantic mapping, not full rule engine.",
+  "source_blobs": {
+    "docs/03-scoring-engine.md": "ca27177e756637996e8aad38c5d8c3304ffb2f44",
+    "docs/31-acceptance-and-routing-architecture.md": "5dad7cb6b8f579bcc44a8ed287e810fed1548506",
+    "policies/POL-001-acceptance-policy.md": "9d86283f4e8ea6693fe2035d46b57384c167ae22",
+    "policies/POL-002-routing-policy.md": "e470e0d3efb22442b1fc8be6d3376a27b763467b",
+    "policies/POL-003-confidence-policy.md": "3d32c8380d688d3f4396adbd2347852e020fba42",
+    "policies/POL-005-human-review-policy.md": "6a4265718a725694755bd2fdc443f367fdf40ac6",
+    "decisions/DEC-005-routing-recommendation.md": "8d8de8516b8b0decafc7de587850069656d99551",
+    "decisions/DEC-008-acceptance-policy.md": "7221b130be790285a6f33f1617b3a2be4c89e73d",
+    "docs/ai-case-brain/BRAIN-003-routing-model.md": "0a660edf92b3461515160c58ea6ff66a82f3c2af",
+    "docs/ai-case-brain/BRAIN-018-brain-output-model.md": "9148ffa3ad7c81077bd13eeb6f4301829645d5ab",
+    "docs/ai-case-brain/BRAIN-021-mapping-brain-rules-to-json-contracts.md": "7b5f10433745a323927ac890b00d9d2f4a6345c6",
+    "docs/contracts/CONTRACT-003-fact-extraction-contract.md": "e0c2e3a4782281a02008b779ea8b1b4589b56416",
+    "docs/contracts/CONTRACT-004-screening-output-contract.md": "2791ccf8c062fdd3b6264137d9576ed9be7f6278",
+    "docs/contracts/CONTRACT-005-decision-output-contract.md": "34f6b846c43ba3282957aaf85b65c9079f20e734",
+    "docs/contracts/CONTRACT-006-crm-handover-contract.md": "179b684faf53f323d7f708ded23565b65478fcce",
+    "docs/contracts/CONTRACT-007-human-review-contract.md": "33c2ad967091304572fb73b2bab86b6360036e22",
+    "frontend-experience/MODULE-4-CASE-CREATION-BLUEPRINT.md": "2561686d6bde45ab8ba3e9bbef6b0f12ce8b70c7",
+    "docs/eh-v2/S2-SCREENING.md": "ec15ab69c41e0487b82b283cacef3e207ccff4b6",
+    "docs/eh-v2/V1-REUSE-AND-MATRIX.md": "1809441e5156eccb8eb4ef679fe98d79effd6616"
+  },
+  "source_case": "TEST-EH-006 derivative; summary confirmation intentionally pending in A, M4.0 explicit simulated continuation assumed; B records conditional interest, not normal onboarding.",
+  "cards": [
+    {
+      "schema_version": "EH-CASE-CARD-1.0",
+      "fixture_only": true,
+      "lead_id": "00000000-0000-4000-8000-000000000001",
+      "decision_id": "TEST-EH-007-A",
+      "test_date": "2027-01-01",
+      "synthetic_source_message": "Jeg er voksen og det er min egen sag. På det opdigtede Prøvesygehus fik jeg efter eget udsagn forkert medicindosis 18. august 2026. Stedet sagde efter min erindring samme dag, at doseringen var forkert. Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. Jeg har aldrig tidligere søgt om erstatning.",
+      "synthetic_confirmation": "Jeg bekræfter, at det er, hvad jeg har fortalt; det er ikke dokumentation.",
+      "summary": "Kundeoplyst mulig medicineringsfejl med kortvarige følger; ingen tidligere sag; journal oplyst, ikke læst.",
+      "canonical_route": "continue",
+      "next_action": "confirm_case_summary",
+      "next_question": "Er dette resumé korrekt?",
+      "user_facing_example": "Du fortæller, at du fik forkert medicindosis på et sygehus den 18. august 2026, havde kortvarige smerter og var indlagt to ekstra dage, men er kommet dig. Du har ikke tidligere søgt erstatning. Vi har endnu ikke læst journalen. Er dette resumé korrekt?",
+      "decision": {
+        "outcome": "continue_intake",
+        "next_step": "ask_next_question",
+        "reason_codes": [
+          {
+            "code": "fixture_policy_supports_next_step",
+            "message": "Fixture forudsætter policy-support, tilstrækkelig IQ og acceptable confidence, ikke automatisk accept.",
+            "severity": "low"
+          }
+        ],
+        "confidence": 0.78,
+        "evaluator_version": "EH-CASE-CARD-1.0-fixture",
+        "input_snapshot": {
+          "lead_id": "00000000-0000-4000-8000-000000000001",
+          "facts": [
+            {
+              "key": "relation",
+              "value": "egen sag, voksen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "event_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "discovery_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "provider",
+              "value": "opdigtet Prøvesygehus",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "treatment",
+              "value": "kunde beskriver forkert medicindosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "impact",
+              "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "reported_provider_acknowledgement",
+              "value": "kunden husker at stedet erkendte forkert dosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "documentation_status",
+              "value": "journal findes ifølge kunden; ikke læst",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "prior_case",
+              "value": "aldrig tidligere søgt",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg har aldrig tidligere søgt om erstatning. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "case_type_candidate",
+              "value": "medication_injury",
+              "value_type": "string",
+              "source": "synthetic_ai_inference",
+              "confidence": 0.78,
+              "confirmation_state": "unconfirmed",
+              "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+            }
+          ],
+          "scores": [
+            {
+              "score_type": "case_strength",
+              "score_value": 75,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "information_quality",
+              "score_value": 85,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "commercial_value",
+              "score_value": 55,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "lead_score",
+              "score_value": 71,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            }
+          ],
+          "missing_information": [
+            {
+              "key": "journal_content",
+              "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+              "priority": 3,
+              "status": "open"
+            },
+            {
+              "key": "case_summary_confirmation",
+              "reason": "M4.1: bekræft det samlede resumé én gang.",
+              "priority": 9,
+              "status": "open"
+            }
+          ],
+          "screening_flags": [],
+          "policy": {
+            "information_quality": "sufficient_for_M4_1_fixture",
+            "acceptance_policy_outcome": "continue",
+            "confidence_acceptable_for_next_step": true,
+            "mandatory_review": false,
+            "review_reasons": [],
+            "critical_missing_information": [],
+            "evaluation_origin": "synthetic_assumptions_not_full_rule_evaluation",
+            "policy_refs": [
+              "DOC-31",
+              "DEC-008",
+              "POL-001",
+              "POL-002",
+              "POL-003",
+              "POL-005"
+            ]
+          },
+          "customer_choice": "wants_eh",
+          "s2_area_coverage": {
+            "timing": "customer_reported",
+            "provider": "customer_reported",
+            "treatment": "customer_reported",
+            "prior_case": "customer_reported",
+            "story_impact": "customer_reported"
+          },
+          "m4_0": "synthetic_explicit_continue_after_preliminary_notice",
+          "summary_confirmation": "pending",
+          "confidence": {
+            "value": 0.78,
+            "band": "high",
+            "origin": "fixture_only_POL-003_band",
+            "reason_codes": [
+              "synthetic_fixture_input"
+            ]
+          }
+        }
+      },
+      "legacy_brain": {
+        "status": "no_exact_legacy_route",
+        "routing": null,
+        "brain_018_full_validated": false
+      },
+      "workflow": {
+        "stage": "M4.1",
+        "m4_0": "synthetic_explicit_continue_after_preliminary_notice",
+        "summary_confirmation": "pending",
+        "review_priority": null
+      },
+      "gates": {
+        "production_data": "blocked",
+        "formal_acceptance": "not_approved",
+        "identity": "not_requested",
+        "terms_and_consent": "not_approved",
+        "power_of_attorney": "not_granted",
+        "document_access": "not_authorized",
+        "external_submission": "blocked",
+        "crm_write": "blocked"
+      },
+      "external_effects": [],
+      "handover_draft": {
+        "lead_id": "00000000-0000-4000-8000-000000000001",
+        "snapshot_version": "EH-CASE-CARD-1.0-fixture",
+        "summary": "Kundeoplyst mulig medicineringsfejl med kortvarige følger; ingen tidligere sag; journal oplyst, ikke læst.",
+        "payload": {
+          "confirmed_facts": [
+            {
+              "key": "relation",
+              "value": "egen sag, voksen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "event_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "discovery_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "provider",
+              "value": "opdigtet Prøvesygehus",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "treatment",
+              "value": "kunde beskriver forkert medicindosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "impact",
+              "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "reported_provider_acknowledgement",
+              "value": "kunden husker at stedet erkendte forkert dosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "documentation_status",
+              "value": "journal findes ifølge kunden; ikke læst",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "prior_case",
+              "value": "aldrig tidligere søgt",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg har aldrig tidligere søgt om erstatning. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            }
+          ],
+          "unconfirmed_facts": [
+            {
+              "key": "case_type_candidate",
+              "value": "medication_injury",
+              "value_type": "string",
+              "source": "synthetic_ai_inference",
+              "confidence": 0.78,
+              "confirmation_state": "unconfirmed",
+              "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+            }
+          ],
+          "open_items": [
+            {
+              "key": "journal_content",
+              "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+              "priority": 3,
+              "status": "open"
+            },
+            {
+              "key": "case_summary_confirmation",
+              "reason": "M4.1: bekræft det samlede resumé én gang.",
+              "priority": 9,
+              "status": "open"
+            }
+          ],
+          "scores": [
+            {
+              "score_type": "case_strength",
+              "score_value": 75,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "information_quality",
+              "score_value": 85,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "commercial_value",
+              "score_value": 55,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "lead_score",
+              "score_value": 71,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            }
+          ],
+          "decision": {
+            "outcome": "continue_intake",
+            "next_step": "ask_next_question",
+            "reason_codes": [
+              {
+                "code": "fixture_policy_supports_next_step",
+                "message": "Fixture forudsætter policy-support, tilstrækkelig IQ og acceptable confidence, ikke automatisk accept.",
+                "severity": "low"
+              }
+            ],
+            "confidence": 0.78,
+            "evaluator_version": "EH-CASE-CARD-1.0-fixture",
+            "input_snapshot": {
+              "lead_id": "00000000-0000-4000-8000-000000000001",
+              "facts": [
+                {
+                  "key": "relation",
+                  "value": "egen sag, voksen",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "event_date",
+                  "value": "2026-08-18",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "discovery_date",
+                  "value": "2026-08-18",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "provider",
+                  "value": "opdigtet Prøvesygehus",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "treatment",
+                  "value": "kunde beskriver forkert medicindosis",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "impact",
+                  "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "reported_provider_acknowledgement",
+                  "value": "kunden husker at stedet erkendte forkert dosis",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "documentation_status",
+                  "value": "journal findes ifølge kunden; ikke læst",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "prior_case",
+                  "value": "aldrig tidligere søgt",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg har aldrig tidligere søgt om erstatning. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "case_type_candidate",
+                  "value": "medication_injury",
+                  "value_type": "string",
+                  "source": "synthetic_ai_inference",
+                  "confidence": 0.78,
+                  "confirmation_state": "unconfirmed",
+                  "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+                }
+              ],
+              "scores": [
+                {
+                  "score_type": "case_strength",
+                  "score_value": 75,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "information_quality",
+                  "score_value": 85,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "commercial_value",
+                  "score_value": 55,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "lead_score",
+                  "score_value": 71,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                }
+              ],
+              "missing_information": [
+                {
+                  "key": "journal_content",
+                  "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+                  "priority": 3,
+                  "status": "open"
+                },
+                {
+                  "key": "case_summary_confirmation",
+                  "reason": "M4.1: bekræft det samlede resumé én gang.",
+                  "priority": 9,
+                  "status": "open"
+                }
+              ],
+              "screening_flags": [],
+              "policy": {
+                "information_quality": "sufficient_for_M4_1_fixture",
+                "acceptance_policy_outcome": "continue",
+                "confidence_acceptable_for_next_step": true,
+                "mandatory_review": false,
+                "review_reasons": [],
+                "critical_missing_information": [],
+                "evaluation_origin": "synthetic_assumptions_not_full_rule_evaluation",
+                "policy_refs": [
+                  "DOC-31",
+                  "DEC-008",
+                  "POL-001",
+                  "POL-002",
+                  "POL-003",
+                  "POL-005"
+                ]
+              },
+              "customer_choice": "wants_eh",
+              "s2_area_coverage": {
+                "timing": "customer_reported",
+                "provider": "customer_reported",
+                "treatment": "customer_reported",
+                "prior_case": "customer_reported",
+                "story_impact": "customer_reported"
+              },
+              "m4_0": "synthetic_explicit_continue_after_preliminary_notice",
+              "summary_confirmation": "pending",
+              "confidence": {
+                "value": 0.78,
+                "band": "high",
+                "origin": "fixture_only_POL-003_band",
+                "reason_codes": [
+                  "synthetic_fixture_input"
+                ]
+              }
+            }
+          },
+          "recommended_next_step": "confirm_case_summary"
+        }
+      },
+      "review_draft": null
+    },
+    {
+      "schema_version": "EH-CASE-CARD-1.0",
+      "fixture_only": true,
+      "lead_id": "00000000-0000-4000-8000-000000000002",
+      "decision_id": "TEST-EH-007-B",
+      "test_date": "2027-01-01",
+      "synthetic_source_message": "Jeg er voksen og det er min egen sag. På det opdigtede Prøvesygehus fik jeg efter eget udsagn forkert medicindosis 18. august 2026. Stedet sagde efter min erindring samme dag, at doseringen var forkert. Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. Jeg har tidligere fået afslag på erstatning; jeg ved ikke hvornår, og jeg kender ikke min eventuelle klagefrist.",
+      "synthetic_confirmation": "Jeg bekræfter, at det er, hvad jeg har fortalt; det er ikke dokumentation.",
+      "summary": "Kundeoplyst mulig medicineringsfejl, kortvarige følger og tidligere afslag; dato og klagestatus ukendt.",
+      "canonical_route": "human_review_required",
+      "next_action": "draft_review",
+      "next_question": null,
+      "user_facing_example": "Da du tidligere har fået en afgørelse, bør den gennemgås nærmere, før vi går videre.",
+      "decision": {
+        "outcome": "human_review",
+        "next_step": "create_review",
+        "reason_codes": [
+          {
+            "code": "prior_decision_requires_review",
+            "message": "Tidligere afgørelse er oplyst; POL-005 kræver review.",
+            "severity": "medium"
+          }
+        ],
+        "confidence": 0.78,
+        "evaluator_version": "EH-CASE-CARD-1.0-fixture",
+        "input_snapshot": {
+          "lead_id": "00000000-0000-4000-8000-000000000002",
+          "facts": [
+            {
+              "key": "relation",
+              "value": "egen sag, voksen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "event_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "discovery_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "provider",
+              "value": "opdigtet Prøvesygehus",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "treatment",
+              "value": "kunde beskriver forkert medicindosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "impact",
+              "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "reported_provider_acknowledgement",
+              "value": "kunden husker at stedet erkendte forkert dosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "documentation_status",
+              "value": "journal findes ifølge kunden; ikke læst",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "prior_case",
+              "value": "tidligere afslag oplyst; afgørelsesdato og eventuel klagefrist ukendt",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg har tidligere fået afslag på erstatning; jeg ved ikke hvornår, og jeg kender ikke min eventuelle klagefrist. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "case_type_candidate",
+              "value": "medication_injury",
+              "value_type": "string",
+              "source": "synthetic_ai_inference",
+              "confidence": 0.78,
+              "confirmation_state": "unconfirmed",
+              "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+            }
+          ],
+          "scores": [
+            {
+              "score_type": "case_strength",
+              "score_value": 75,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "information_quality",
+              "score_value": 85,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "commercial_value",
+              "score_value": 55,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "lead_score",
+              "score_value": 71,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            }
+          ],
+          "missing_information": [
+            {
+              "key": "journal_content",
+              "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+              "priority": 3,
+              "status": "open"
+            },
+            {
+              "key": "prior_decision_date_and_appeal_status",
+              "reason": "Tidligere afslag og uafklaret dato/klagefrist kræver vurdering; ingen frist beregnet.",
+              "priority": 9,
+              "status": "open"
+            }
+          ],
+          "screening_flags": [
+            {
+              "code": "needs_human_review",
+              "severity": "medium",
+              "message": "Tidligere afgørelse er oplyst; POL-005 kræver review."
+            }
+          ],
+          "policy": {
+            "information_quality": "sufficient_for_review",
+            "acceptance_policy_outcome": "human_review_required",
+            "confidence_acceptable_for_next_step": false,
+            "mandatory_review": true,
+            "review_reasons": [
+              "prior_decision_requires_review"
+            ],
+            "critical_missing_information": [
+              "prior_decision_date_and_appeal_status"
+            ],
+            "evaluation_origin": "synthetic_assumptions_not_full_rule_evaluation",
+            "policy_refs": [
+              "DOC-31",
+              "DEC-008",
+              "POL-001",
+              "POL-002",
+              "POL-003",
+              "POL-005"
+            ]
+          },
+          "customer_choice": "conditional_interest_in_eh",
+          "s2_area_coverage": {
+            "timing": "customer_reported",
+            "provider": "customer_reported",
+            "treatment": "customer_reported",
+            "prior_case": "partially_known",
+            "story_impact": "customer_reported"
+          },
+          "m4_0": "blocked_by_review",
+          "summary_confirmation": "pending",
+          "confidence": {
+            "value": 0.78,
+            "band": "high",
+            "origin": "fixture_only_POL-003_band",
+            "reason_codes": [
+              "synthetic_fixture_input"
+            ]
+          }
+        }
+      },
+      "legacy_brain": {
+        "status": "route_mapping_only",
+        "routing": {
+          "routing_target": "human_review",
+          "recommended_action": "manual_review",
+          "human_review_required": true,
+          "review_priority": "medium"
+        },
+        "brain_018_full_validated": false
+      },
+      "workflow": {
+        "stage": "M4.0_blocked",
+        "m4_0": "blocked_by_review",
+        "summary_confirmation": "pending",
+        "review_priority": "medium_fixture_only_due_date_unknown"
+      },
+      "gates": {
+        "production_data": "blocked",
+        "formal_acceptance": "not_approved",
+        "identity": "not_requested",
+        "terms_and_consent": "not_approved",
+        "power_of_attorney": "not_granted",
+        "document_access": "not_authorized",
+        "external_submission": "blocked",
+        "crm_write": "blocked"
+      },
+      "external_effects": [],
+      "handover_draft": {
+        "lead_id": "00000000-0000-4000-8000-000000000002",
+        "snapshot_version": "EH-CASE-CARD-1.0-fixture",
+        "summary": "Kundeoplyst mulig medicineringsfejl, kortvarige følger og tidligere afslag; dato og klagestatus ukendt.",
+        "payload": {
+          "confirmed_facts": [
+            {
+              "key": "relation",
+              "value": "egen sag, voksen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "event_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "discovery_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "provider",
+              "value": "opdigtet Prøvesygehus",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "treatment",
+              "value": "kunde beskriver forkert medicindosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "impact",
+              "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "reported_provider_acknowledgement",
+              "value": "kunden husker at stedet erkendte forkert dosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "documentation_status",
+              "value": "journal findes ifølge kunden; ikke læst",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "prior_case",
+              "value": "tidligere afslag oplyst; afgørelsesdato og eventuel klagefrist ukendt",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg har tidligere fået afslag på erstatning; jeg ved ikke hvornår, og jeg kender ikke min eventuelle klagefrist. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            }
+          ],
+          "unconfirmed_facts": [
+            {
+              "key": "case_type_candidate",
+              "value": "medication_injury",
+              "value_type": "string",
+              "source": "synthetic_ai_inference",
+              "confidence": 0.78,
+              "confirmation_state": "unconfirmed",
+              "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+            }
+          ],
+          "open_items": [
+            {
+              "key": "journal_content",
+              "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+              "priority": 3,
+              "status": "open"
+            },
+            {
+              "key": "prior_decision_date_and_appeal_status",
+              "reason": "Tidligere afslag og uafklaret dato/klagefrist kræver vurdering; ingen frist beregnet.",
+              "priority": 9,
+              "status": "open"
+            }
+          ],
+          "scores": [
+            {
+              "score_type": "case_strength",
+              "score_value": 75,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "information_quality",
+              "score_value": 85,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "commercial_value",
+              "score_value": 55,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "lead_score",
+              "score_value": 71,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            }
+          ],
+          "decision": {
+            "outcome": "human_review",
+            "next_step": "create_review",
+            "reason_codes": [
+              {
+                "code": "prior_decision_requires_review",
+                "message": "Tidligere afgørelse er oplyst; POL-005 kræver review.",
+                "severity": "medium"
+              }
+            ],
+            "confidence": 0.78,
+            "evaluator_version": "EH-CASE-CARD-1.0-fixture",
+            "input_snapshot": {
+              "lead_id": "00000000-0000-4000-8000-000000000002",
+              "facts": [
+                {
+                  "key": "relation",
+                  "value": "egen sag, voksen",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "event_date",
+                  "value": "2026-08-18",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "discovery_date",
+                  "value": "2026-08-18",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "provider",
+                  "value": "opdigtet Prøvesygehus",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "treatment",
+                  "value": "kunde beskriver forkert medicindosis",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "impact",
+                  "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "reported_provider_acknowledgement",
+                  "value": "kunden husker at stedet erkendte forkert dosis",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "documentation_status",
+                  "value": "journal findes ifølge kunden; ikke læst",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "prior_case",
+                  "value": "tidligere afslag oplyst; afgørelsesdato og eventuel klagefrist ukendt",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg har tidligere fået afslag på erstatning; jeg ved ikke hvornår, og jeg kender ikke min eventuelle klagefrist. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "case_type_candidate",
+                  "value": "medication_injury",
+                  "value_type": "string",
+                  "source": "synthetic_ai_inference",
+                  "confidence": 0.78,
+                  "confirmation_state": "unconfirmed",
+                  "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+                }
+              ],
+              "scores": [
+                {
+                  "score_type": "case_strength",
+                  "score_value": 75,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "information_quality",
+                  "score_value": 85,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "commercial_value",
+                  "score_value": 55,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "lead_score",
+                  "score_value": 71,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                }
+              ],
+              "missing_information": [
+                {
+                  "key": "journal_content",
+                  "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+                  "priority": 3,
+                  "status": "open"
+                },
+                {
+                  "key": "prior_decision_date_and_appeal_status",
+                  "reason": "Tidligere afslag og uafklaret dato/klagefrist kræver vurdering; ingen frist beregnet.",
+                  "priority": 9,
+                  "status": "open"
+                }
+              ],
+              "screening_flags": [
+                {
+                  "code": "needs_human_review",
+                  "severity": "medium",
+                  "message": "Tidligere afgørelse er oplyst; POL-005 kræver review."
+                }
+              ],
+              "policy": {
+                "information_quality": "sufficient_for_review",
+                "acceptance_policy_outcome": "human_review_required",
+                "confidence_acceptable_for_next_step": false,
+                "mandatory_review": true,
+                "review_reasons": [
+                  "prior_decision_requires_review"
+                ],
+                "critical_missing_information": [
+                  "prior_decision_date_and_appeal_status"
+                ],
+                "evaluation_origin": "synthetic_assumptions_not_full_rule_evaluation",
+                "policy_refs": [
+                  "DOC-31",
+                  "DEC-008",
+                  "POL-001",
+                  "POL-002",
+                  "POL-003",
+                  "POL-005"
+                ]
+              },
+              "customer_choice": "conditional_interest_in_eh",
+              "s2_area_coverage": {
+                "timing": "customer_reported",
+                "provider": "customer_reported",
+                "treatment": "customer_reported",
+                "prior_case": "partially_known",
+                "story_impact": "customer_reported"
+              },
+              "m4_0": "blocked_by_review",
+              "summary_confirmation": "pending",
+              "confidence": {
+                "value": 0.78,
+                "band": "high",
+                "origin": "fixture_only_POL-003_band",
+                "reason_codes": [
+                  "synthetic_fixture_input"
+                ]
+              }
+            }
+          },
+          "recommended_next_step": "draft_review"
+        }
+      },
+      "review_draft": {
+        "lead_id": "00000000-0000-4000-8000-000000000002",
+        "review_id": "00000000-0000-4000-8000-000000000003",
+        "status": "open",
+        "reason": "prior_decision_requires_review",
+        "priority": "medium",
+        "created_at": "2027-01-01T00:00:00Z",
+        "context": {
+          "summary": "Kundeoplyst mulig medicineringsfejl, kortvarige følger og tidligere afslag; dato og klagestatus ukendt.",
+          "facts": [
+            {
+              "key": "relation",
+              "value": "egen sag, voksen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "event_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "discovery_date",
+              "value": "2026-08-18",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "provider",
+              "value": "opdigtet Prøvesygehus",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "treatment",
+              "value": "kunde beskriver forkert medicindosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "impact",
+              "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "reported_provider_acknowledgement",
+              "value": "kunden husker at stedet erkendte forkert dosis",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "documentation_status",
+              "value": "journal findes ifølge kunden; ikke læst",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "prior_case",
+              "value": "tidligere afslag oplyst; afgørelsesdato og eventuel klagefrist ukendt",
+              "value_type": "string",
+              "source": "synthetic_user_confirmation",
+              "confidence": 1,
+              "confirmation_state": "confirmed",
+              "evidence": "Jeg har tidligere fået afslag på erstatning; jeg ved ikke hvornår, og jeg kender ikke min eventuelle klagefrist. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+            },
+            {
+              "key": "case_type_candidate",
+              "value": "medication_injury",
+              "value_type": "string",
+              "source": "synthetic_ai_inference",
+              "confidence": 0.78,
+              "confirmation_state": "unconfirmed",
+              "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+            }
+          ],
+          "missing_information": [
+            {
+              "key": "journal_content",
+              "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+              "priority": 3,
+              "status": "open"
+            },
+            {
+              "key": "prior_decision_date_and_appeal_status",
+              "reason": "Tidligere afslag og uafklaret dato/klagefrist kræver vurdering; ingen frist beregnet.",
+              "priority": 9,
+              "status": "open"
+            }
+          ],
+          "scores": [
+            {
+              "score_type": "case_strength",
+              "score_value": 75,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "information_quality",
+              "score_value": 85,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "commercial_value",
+              "score_value": 55,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            },
+            {
+              "score_type": "lead_score",
+              "score_value": 71,
+              "confidence": 0.78,
+              "version": "TEST-EH-006-fixture",
+              "explanation": [
+                "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                "Confidence 0,78 er konstrueret og ikke kalibreret."
+              ]
+            }
+          ],
+          "decision": {
+            "outcome": "human_review",
+            "next_step": "create_review",
+            "reason_codes": [
+              {
+                "code": "prior_decision_requires_review",
+                "message": "Tidligere afgørelse er oplyst; POL-005 kræver review.",
+                "severity": "medium"
+              }
+            ],
+            "confidence": 0.78,
+            "evaluator_version": "EH-CASE-CARD-1.0-fixture",
+            "input_snapshot": {
+              "lead_id": "00000000-0000-4000-8000-000000000002",
+              "facts": [
+                {
+                  "key": "relation",
+                  "value": "egen sag, voksen",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg er voksen og det er min egen sag. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "event_date",
+                  "value": "2026-08-18",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "18. august 2026 [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "discovery_date",
+                  "value": "2026-08-18",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "provider",
+                  "value": "opdigtet Prøvesygehus",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "På det opdigtede Prøvesygehus [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "treatment",
+                  "value": "kunde beskriver forkert medicindosis",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "fik jeg efter eget udsagn forkert medicindosis [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "impact",
+                  "value": "kunde beskriver kortvarige smerter og to ekstra indlæggelsesdage; rask igen",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg havde kortvarige smerter og var indlagt to ekstra dage, men er rask igen. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "reported_provider_acknowledgement",
+                  "value": "kunden husker at stedet erkendte forkert dosis",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Stedet sagde efter min erindring samme dag, at doseringen var forkert. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "documentation_status",
+                  "value": "journal findes ifølge kunden; ikke læst",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg ved, at der findes journaloplysninger, men de er ikke læst af EH. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "prior_case",
+                  "value": "tidligere afslag oplyst; afgørelsesdato og eventuel klagefrist ukendt",
+                  "value_type": "string",
+                  "source": "synthetic_user_confirmation",
+                  "confidence": 1,
+                  "confirmation_state": "confirmed",
+                  "evidence": "Jeg har tidligere fået afslag på erstatning; jeg ved ikke hvornår, og jeg kender ikke min eventuelle klagefrist. [Fiktiv bekræftelse af kundens udsagn, ikke af det objektive forhold.]"
+                },
+                {
+                  "key": "case_type_candidate",
+                  "value": "medication_injury",
+                  "value_type": "string",
+                  "source": "synthetic_ai_inference",
+                  "confidence": 0.78,
+                  "confirmation_state": "unconfirmed",
+                  "evidence": "Fiktiv klassifikationskandidat fra kundens beskrivelse; ikke medicinsk eller juridisk vurdering."
+                }
+              ],
+              "scores": [
+                {
+                  "score_type": "case_strength",
+                  "score_value": 75,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "information_quality",
+                  "score_value": 85,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "commercial_value",
+                  "score_value": 55,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "Konstrueret input fra TEST-EH-006; ikke beregnet fra facts eller V1-pointtabeller.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                },
+                {
+                  "score_type": "lead_score",
+                  "score_value": 71,
+                  "confidence": 0.78,
+                  "version": "TEST-EH-006-fixture",
+                  "explanation": [
+                    "75*0.5 + 85*0.2 + 55*0.3 = 71; kun aritmetik fra DOC-03 v2.0.",
+                    "Confidence 0,78 er konstrueret og ikke kalibreret."
+                  ]
+                }
+              ],
+              "missing_information": [
+                {
+                  "key": "journal_content",
+                  "reason": "Dokument indgår ikke i den fiktive test; indhentes først når relevant og godkendt.",
+                  "priority": 3,
+                  "status": "open"
+                },
+                {
+                  "key": "prior_decision_date_and_appeal_status",
+                  "reason": "Tidligere afslag og uafklaret dato/klagefrist kræver vurdering; ingen frist beregnet.",
+                  "priority": 9,
+                  "status": "open"
+                }
+              ],
+              "screening_flags": [
+                {
+                  "code": "needs_human_review",
+                  "severity": "medium",
+                  "message": "Tidligere afgørelse er oplyst; POL-005 kræver review."
+                }
+              ],
+              "policy": {
+                "information_quality": "sufficient_for_review",
+                "acceptance_policy_outcome": "human_review_required",
+                "confidence_acceptable_for_next_step": false,
+                "mandatory_review": true,
+                "review_reasons": [
+                  "prior_decision_requires_review"
+                ],
+                "critical_missing_information": [
+                  "prior_decision_date_and_appeal_status"
+                ],
+                "evaluation_origin": "synthetic_assumptions_not_full_rule_evaluation",
+                "policy_refs": [
+                  "DOC-31",
+                  "DEC-008",
+                  "POL-001",
+                  "POL-002",
+                  "POL-003",
+                  "POL-005"
+                ]
+              },
+              "customer_choice": "conditional_interest_in_eh",
+              "s2_area_coverage": {
+                "timing": "customer_reported",
+                "provider": "customer_reported",
+                "treatment": "customer_reported",
+                "prior_case": "partially_known",
+                "story_impact": "customer_reported"
+              },
+              "m4_0": "blocked_by_review",
+              "summary_confirmation": "pending",
+              "confidence": {
+                "value": 0.78,
+                "band": "high",
+                "origin": "fixture_only_POL-003_band",
+                "reason_codes": [
+                  "synthetic_fixture_input"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "test_results": [
+    {
+      "name": "A: normal next clarification",
+      "expected_valid": true,
+      "observed_valid": true,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "B: prior rejection overrides",
+      "expected_valid": true,
+      "observed_valid": true,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "B must not be forced into M4.1",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "mandatory review priority",
+        "handover draft snapshot"
+      ]
+    },
+    {
+      "name": "A must not invent onboarding_later",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "no invented legacy route"
+      ]
+    },
+    {
+      "name": "Reject empty facts",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "fact shape",
+        "handover draft snapshot"
+      ]
+    },
+    {
+      "name": "Reject confirmed AI inference",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "AI inference unconfirmed",
+        "confirmation source",
+        "handover draft snapshot"
+      ]
+    },
+    {
+      "name": "Reject missing reason codes",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "decision reasons",
+        "handover draft snapshot"
+      ]
+    },
+    {
+      "name": "Reject out-of-range score",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "score shape",
+        "weighted fixture arithmetic",
+        "handover draft snapshot"
+      ]
+    },
+    {
+      "name": "Reject CRM write allowed",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "all action gates"
+      ]
+    },
+    {
+      "name": "Reject wait_for_user when actual question",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "M4.1 mapping",
+        "handover draft snapshot"
+      ]
+    },
+    {
+      "name": "Reject missing policy support for continue",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "continue fixture preconditions",
+        "handover draft snapshot"
+      ]
+    },
+    {
+      "name": "Reject unconfirmed M4.0 continuation",
+      "expected_valid": false,
+      "observed_valid": false,
+      "passed": true,
+      "errors": [
+        "continue fixture preconditions",
+        "handover draft snapshot"
+      ]
+    }
+  ]
+}
