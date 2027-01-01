@@ -140,3 +140,6 @@ Se [fuldt testresultat](TEST-AGENT-004-MODULE-4-RESULT.md). KB 1.2 og Builder-af
 
 
 **TEST-EH-005A afsluttet (31. december 2026):** [Se resultat](TEST-AGENT-005-KB-1.3-RESULT.md). 8/8 målrettede kilder selvrapporteret læst fuldt og korrekte originalhashes før vurderingen. Scorearitmetik og tabelpoint kontrolleret; fuld regel-for-regel evaluering, confidence, formel route og BRAIN/CONTRACT-validering ikke bestået (DOC-31/CONTRACT-003–007 ikke læst/valideret). Ingen M4 eller tidligere-afgørelse-gentest. Ingen patientdata eller integration.
+
+
+**TEST-EH-006, 1. januar 2027:** [Isoleret beslutnings- og kontrakttest](TEST-AGENT-006-DECISION-CONTRACT-RESULT.md) afsluttet. DOC-31 og CONTRACT-003–007 rapporteret læst før resultat; tidligere afgørelse med uafklaret frist udløste korrekt faglig review uanset ens score/confidence-fixtures. Normal M4-route fortsat blokeret af uafklaret semantisk mapping mellem nyere policy og ældre BRAIN/CONTRACT, manglende fuldt valideret fakta/score/confidence/output. Ingen ændring af V1, konfiguration eller integration. Næste: afgrænset teknisk mapping, ikke ny tærskel.
