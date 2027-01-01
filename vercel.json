@@ -2,6 +2,11 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "outputDirectory": "public",
+  "functions": {
+    "api/eh-ai-demo.mjs": {
+      "maxDuration": 60
+    }
+  },
   "rewrites": [
     {
       "source": "/",
@@ -18,6 +23,10 @@
     {
       "source": "/flow/:path*",
       "destination": "/frontend-experience/:path*"
+    },
+    {
+      "source": "/eh-ai-demo",
+      "destination": "/frontend-experience/eh-v2-ai-demo.html"
     }
   ],
   "headers": [
@@ -33,6 +42,35 @@
           "value": "strict-origin-when-cross-origin"
         }
       ]
+    },
+    {
+      "source": "/eh-ai-demo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/frontend-experience/eh-v2-ai-demo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
+  ],
+  "regions": [
+    "fra1"
   ]
 }
